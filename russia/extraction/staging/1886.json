@@ -1,0 +1,19 @@
+{
+ "year": 1886,
+ "task": "C",
+ "files": [
+  "1884-1890_Svedeniia_hvd.32044099720328.pdf"
+ ],
+ "processed_at": "2026-12-21 05:52 UTC",
+ "partial": false,
+ "resume": "",
+ "imports": [],
+ "exports": [],
+ "totals": [],
+ "check": "No full-year 1886 figures exist in the file, so there is nothing to check. Verified: the only 1886 issue (pp.164-202) covers 1 Jan to 1 Mar 1886 (title p.164; Табл. IV p.188 columns 'Въ Февралѣ' and 'Съ 1 Января по 1 Марта'). Later issues (1887: Jan-Mar p.206, Jan-Apr p.252, Jan-Jul p.296) compare with the same months of 1886 only. The 1883-1890 summary appendix (pp.495-571, published 1891) gives 1886 only as group totals (Табл. XXXIII москательные товары p.538, Табл. XXXV изделия из металлов p.540), with no separate sulphur, saltpetre or arms lines. No MSU check (pre-1896).",
+ "year_notes": [
+  "No arms entries recorded for 1886: no annual Obzor for 1886 is in the source set, and the monthly bulletin file 1884-1890_Svedeniia holds no December or full-year 1886 issue (only 1 Jan-1 Mar 1886, European frontier). Per the work list, only full-year cumulative figures are taken, so partial-year figures were not entered.",
+  "Partial-year data exists if a historian wants it: 1884-1890_Svedeniia p.188 (Табл. IV, imports Jan-Feb 1886, thousand pud / thousand rubles): edged weapons art.171а 0 / 2; firearms art.171б 1 / 70 (rounded, European frontier only). Sulphur and saltpetre on p.183.",
+  "Possible full-year sources to look for: Obzor vneshnei torgovli za 1886 god (advertised in the bulletin, p.355, price 4 rub.), not in russia/raw/."
+ ]
+}

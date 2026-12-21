@@ -1,0 +1,101 @@
+{
+ "year": 1827,
+ "task": "A",
+ "files": [
+  "1824-1827_1829_GosVneshTorg_uc1.c2630395.pdf"
+ ],
+ "processed_at": "2026-12-21 09:40 UTC",
+ "partial": false,
+ "resume": "",
+ "imports": [
+  {
+   "type": "Sulphur",
+   "type_original": "Сѣры",
+   "tariff_article": null,
+   "category": "Raw material",
+   "raw_material": true,
+   "partner": null,
+   "frontier": "Baltic Sea",
+   "quantity": 129165,
+   "unit": "pud",
+   "value_rubles": 452077,
+   "ruble": "assignat",
+   "entry": "Trade",
+   "source": "1824-1827_1829_GosVneshTorg_uc1.c2630395.pdf p.327 (printed p.20), IV. Общій видъ привозной торговли за 1827 годъ, по Европейской торговлѣ",
+   "note": ""
+  },
+  {
+   "type": "Sulphur",
+   "type_original": "Сѣры",
+   "tariff_article": null,
+   "category": "Raw material",
+   "raw_material": true,
+   "partner": null,
+   "frontier": "Western land frontier (European)",
+   "quantity": 61,
+   "unit": "pud",
+   "value_rubles": 213,
+   "ruble": "assignat",
+   "entry": "Trade",
+   "source": "1824-1827_1829_GosVneshTorg_uc1.c2630395.pdf p.327 (printed p.20), IV. Общій видъ привозной торговли за 1827 годъ, по Европейской торговлѣ",
+   "note": ""
+  },
+  {
+   "type": "Sulphur",
+   "type_original": "Сѣры",
+   "tariff_article": null,
+   "category": "Raw material",
+   "raw_material": true,
+   "partner": null,
+   "frontier": "Black Sea and Sea of Azov",
+   "quantity": 29829,
+   "unit": "pud",
+   "value_rubles": 89487,
+   "ruble": "assignat",
+   "entry": "Trade",
+   "source": "1824-1827_1829_GosVneshTorg_uc1.c2630395.pdf p.327 (printed p.20), IV. Общій видъ привозной торговли за 1827 годъ, по Европейской торговлѣ",
+   "note": ""
+  },
+  {
+   "type": "Saltpetre",
+   "type_original": "Селитры",
+   "tariff_article": null,
+   "category": "Raw material",
+   "raw_material": true,
+   "partner": "Grand Duchy of Finland",
+   "frontier": null,
+   "quantity": 180,
+   "unit": "pud",
+   "value_rubles": 7200,
+   "ruble": "assignat",
+   "entry": "Trade",
+   "source": "1824-1827_1829_GosVneshTorg_uc1.c2630395.pdf p.361 (printed p.46), XIV. Вѣдомость о товарахъ привезенныхъ изъ Финляндіи [1827]",
+   "note": "Quantity printed '180' with no unit; pud assumed (column mixes pud, barrels, chetverts). Doubtful: implied 40 rub/pud vs ~9 rub/pud in the 1824-25 Finland saltpetre rows, so the unit may be something larger than pud. Separate table of trade with Finland; NOT included in the general import table IV total. No saltpetre row in table IV this year."
+  }
+ ],
+ "exports": [],
+ "totals": [
+  {
+   "list": "imports",
+   "type": "Sulphur",
+   "quantity": 159055,
+   "value_rubles": 541777,
+   "source": "p.327 И того (European) = p.328 Всего вообще (no Asian sulphur)"
+  },
+  {
+   "list": "imports",
+   "type": "Saltpetre (Finland table)",
+   "quantity": 180,
+   "value_rubles": 7200,
+   "source": "p.361 XIV (single row)"
+  }
+ ],
+ "check": "Frontier rows match printed totals: sulphur 129165 + 61 + 29829 = 159055 pud; 452077 + 213 + 89487 = 541777 rub (European И того = Всего вообще, no Asian sulphur; no funt printed this year). Finland saltpetre single row; group subtotal 561,360 consistent with 7,200 (with copper read as 283,655).",
+ "year_notes": [
+  "1827 section of the multi-year volume (pp.298-~375 of the PDF). Same layout as 1822-26: general export (III, pp.314-322) and import (IV, pp.324-330) tables by frontier, partner 'Not specified'. Ruble type not stated; entered as assignat, following 1822.",
+  "New this year: tables VII/VIII of principal goods by nation (pp.340-346), but they list only main goods and contain no sulphur, saltpetre or arms, so no country split is available.",
+  "No arms rows in the export table III: no saltpetre, sulphur, shot or arms exports. No firearms, edged weapons, gunpowder or cannon in III, IV, the transit table XII (p.355; 'ножей, вилокъ' = cutlery), the Kingdom of Poland tables (pp.357-358), the Finland export table (p.362) or the Bessarabia tables (pp.365-366).",
+  "Saltpetre imported from Finland (XIV) recorded as its own row with partner 'Grand Duchy of Finland'; it is outside the general import total.",
+  "Customs-house tables V and VI (pp.332-338) repeat the main articles and were not added, to avoid double counting."
+ ]
+}
