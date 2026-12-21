@@ -1,0 +1,101 @@
+{
+ "year": 1828,
+ "task": "A",
+ "files": [
+  "1828_GosVneshTorg_uc1.c2630396.pdf"
+ ],
+ "processed_at": "2026-12-21 11:22 UTC",
+ "partial": false,
+ "resume": "",
+ "imports": [
+  {
+   "type": "Sulphur",
+   "type_original": "Сѣры",
+   "tariff_article": null,
+   "category": "Raw material",
+   "raw_material": true,
+   "partner": null,
+   "frontier": "Baltic Sea",
+   "quantity": 87988,
+   "unit": "pud",
+   "value_rubles": 216575,
+   "ruble": "assignat",
+   "entry": "Trade",
+   "source": "1828_GosVneshTorg_uc1.c2630396.pdf p.39 (printed p.20), IV. Общій видъ привозной торговли за 1828 годъ, по Европейской торговлѣ",
+   "note": ""
+  },
+  {
+   "type": "Sulphur",
+   "type_original": "Сѣры",
+   "tariff_article": null,
+   "category": "Raw material",
+   "raw_material": true,
+   "partner": null,
+   "frontier": "Western land frontier (European)",
+   "quantity": 1,
+   "unit": "pud",
+   "value_rubles": 15,
+   "ruble": "assignat",
+   "entry": "Trade",
+   "source": "1828_GosVneshTorg_uc1.c2630396.pdf p.39 (printed p.20), IV. Общій видъ привозной торговли за 1828 годъ, по Европейской торговлѣ",
+   "note": ""
+  },
+  {
+   "type": "Sulphur",
+   "type_original": "Сѣры",
+   "tariff_article": null,
+   "category": "Raw material",
+   "raw_material": true,
+   "partner": null,
+   "frontier": "Black Sea and Sea of Azov",
+   "quantity": 798,
+   "unit": "pud",
+   "value_rubles": 24351,
+   "ruble": "assignat",
+   "entry": "Trade",
+   "source": "1828_GosVneshTorg_uc1.c2630396.pdf p.39 (printed p.20), IV. Общій видъ привозной торговли за 1828 годъ, по Европейской торговлѣ",
+   "note": "Implied ~30.5 rub/pud, far above Baltic ~2.5 rub/pud; digits clear and confirmed by the И того column."
+  },
+  {
+   "type": "Saltpetre",
+   "type_original": "Селитры",
+   "tariff_article": null,
+   "category": "Raw material",
+   "raw_material": true,
+   "partner": "Grand Duchy of Finland",
+   "frontier": null,
+   "quantity": 1982,
+   "unit": "pud",
+   "value_rubles": 16100,
+   "ruble": "assignat",
+   "entry": "Trade",
+   "source": "1828_GosVneshTorg_uc1.c2630396.pdf p.73 (printed p.46), XIV. Вѣдомость о товарахъ привезенныхъ изъ Финляндіи [1828]",
+   "note": "Separate table of trade with Finland; NOT included in the general import table IV total. Unit not printed on the line, pud assumed (as 1829, 1991 pud); implied ~8.1 rub/pud, in line with 1824-25 and 1829."
+  }
+ ],
+ "exports": [],
+ "totals": [
+  {
+   "list": "imports",
+   "type": "Sulphur",
+   "quantity": 88787,
+   "value_rubles": 240941,
+   "source": "p.39 IV, И того по Европейской торговлѣ; p.40 Всего вообще identical (no Asian sulphur)"
+  },
+  {
+   "list": "imports",
+   "type": "Saltpetre (Finland, table XIV)",
+   "quantity": 1982,
+   "value_rubles": 16100,
+   "source": "p.73 XIV; fits group subtotal 427,026 (255,358+16,100+146,075+3,213+6,280)"
+  }
+ ],
+ "check": "Frontier rows match printed totals: sulphur 87988 + 1 + 798 = 88787 pud; 216575 + 15 + 24351 = 240941 rub (European И того = Всего вообще, no Asian sulphur, no funt). Finland saltpetre single row; group subtotal 427,026 adds up exactly.",
+ "year_notes": [
+  "Single-year volume for 1828, same layout as the 1824-29 volume: general export (III, pp.26-34) and import (IV, pp.36-42) tables by frontier, partner 'Not specified'. Ruble type not stated; entered as assignat, following 1822.",
+  "Tables VII/VIII of principal goods by nation (pp.52-58) list only main goods, no sulphur, saltpetre or arms, so no country split is available.",
+  "No arms rows in the export table III: no saltpetre, sulphur, shot or arms exports. No firearms, edged weapons, gunpowder or cannon in III, IV, the transit table XII (p.67; 'ножей, вилокъ' = cutlery), the Kingdom of Poland tables (pp.69-70), the Finland export table (p.74) or the Bessarabia tables (pp.77-82).",
+  "1828 was a Russo-Turkish war year; the preface notes Black Sea/Azov trade fell to under 9 million rubles. Saltpetre imported from Finland (XIV) recorded with partner 'Grand Duchy of Finland', outside the general import total.",
+  "Customs-house tables V and VI (pp.44-50) repeat the main articles and were not added, to avoid double counting."
+ ]
+}
