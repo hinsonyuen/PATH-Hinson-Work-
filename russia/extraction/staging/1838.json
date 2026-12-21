@@ -1,0 +1,93 @@
+{
+ "year": 1838,
+ "task": "A",
+ "files": [
+  "1836-39_Obzor_uc1.c2630397.pdf"
+ ],
+ "processed_at": "2026-12-21 14:35 UTC",
+ "partial": false,
+ "resume": "",
+ "imports": [
+  {
+   "type": "Sulphur",
+   "type_original": "Сѣры",
+   "tariff_article": null,
+   "category": "Raw material",
+   "raw_material": true,
+   "partner": null,
+   "frontier": "Baltic Sea",
+   "quantity": null,
+   "unit": null,
+   "value_rubles": 480801,
+   "ruble": "assignat",
+   "entry": "Trade",
+   "source": "1836-39_Obzor_uc1.c2630397.pdf p.329 (printed p.22) and p.330 (printed p.23), IV. Общій видъ привозной торговли за 1838 годъ, по Европейской торговлѣ",
+   "note": "Value only: the quantity columns print dots for sulphur this year (as 1837)."
+  },
+  {
+   "type": "Sulphur",
+   "type_original": "Сѣры",
+   "tariff_article": null,
+   "category": "Raw material",
+   "raw_material": true,
+   "partner": null,
+   "frontier": "Western land frontier (European)",
+   "quantity": null,
+   "unit": null,
+   "value_rubles": 50,
+   "ruble": "assignat",
+   "entry": "Trade",
+   "source": "1836-39_Obzor_uc1.c2630397.pdf p.329 (printed p.22) and p.330 (printed p.23), IV. Общій видъ привозной торговли за 1838 годъ, по Европейской торговлѣ",
+   "note": "Value only: the quantity columns print dots for sulphur this year (as 1837)."
+  },
+  {
+   "type": "Sulphur",
+   "type_original": "Сѣры",
+   "tariff_article": null,
+   "category": "Raw material",
+   "raw_material": true,
+   "partner": null,
+   "frontier": "Black Sea and Sea of Azov",
+   "quantity": null,
+   "unit": null,
+   "value_rubles": 7565,
+   "ruble": "assignat",
+   "entry": "Trade",
+   "source": "1836-39_Obzor_uc1.c2630397.pdf p.329 (printed p.22) and p.330 (printed p.23), IV. Общій видъ привозной торговли за 1838 годъ, по Европейской торговлѣ",
+   "note": "Value only: the quantity columns print dots for sulphur this year (as 1837)."
+  },
+  {
+   "type": "Sulphur",
+   "type_original": "Сѣры",
+   "tariff_article": null,
+   "category": "Raw material",
+   "raw_material": true,
+   "partner": null,
+   "frontier": "Georgia and Transcaucasian provinces (Asian)",
+   "quantity": null,
+   "unit": null,
+   "value_rubles": 201,
+   "ruble": "assignat",
+   "entry": "Trade",
+   "source": "1836-39_Obzor_uc1.c2630397.pdf p.329 (printed p.22) and p.330 (printed p.23), IV. Общій видъ привозной торговли за 1838 годъ, по Азіятской торговлѣ",
+   "note": "Value only: the quantity columns print dots for sulphur this year (as 1837)."
+  }
+ ],
+ "exports": [],
+ "totals": [
+  {
+   "list": "imports",
+   "type": "Sulphur",
+   "quantity": null,
+   "value_rubles": 488617,
+   "source": "p.329 European И того 488416 rub + p.330 Asian И того 201 = p.330 Всего вообще 488617"
+  }
+ ],
+ "check": "Frontier rows match printed totals: sulphur 480801 + 50 + 7565 = 488416 rub (European И того); + Asian (Georgia) 201 = Всего вообще 488617 rub. No quantities printed. Read at 300 dpi.",
+ "year_notes": [
+  "1838 section of the multi-year volume 1836-39 (PDF pp.292-439; 1839 starts p.440; printed page = PDF page - 309). Same layout as 1836-37: export table III (pp.319-328) and import table IV (pp.329-336) by frontier, partner 'Not specified'.",
+  "Ruble: the balance tables are headed 'ассигнаціи', so values are assignat rubles.",
+  "Sulphur imports printed by value only (488,617 rub, vs 466,719 rub in 1837); quantity columns dotted. White Sea, Caspian, Asian land frontier and Kiakhta columns empty for sulphur.",
+  "No saltpetre: the Finland import table XVI (p.373, printed p.66) has no saltpetre line. No firearms, edged weapons, gunpowder, cannon or shot in imports (IV) or exports (III); export table and Finland export table (p.374) have no arms, sulphur, saltpetre or powder lines. Lead (свинецъ) not recorded per rules. find_hits flagged only p.329 (sulphur), p.305 (warships in preface) and p.428 ('Пуль' = merchant name in register)."
+ ]
+}
