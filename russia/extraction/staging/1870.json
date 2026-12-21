@@ -1,0 +1,93 @@
+{
+ "year": 1870,
+ "task": "B",
+ "files": [
+  "1870-pt2_Obzor_uc1.c2630410.pdf"
+ ],
+ "processed_at": "2026-12-21 14:55 UTC",
+ "partial": false,
+ "resume": "",
+ "imports": [
+  {
+   "type": "Sulphur, all kinds and flowers of sulphur, also sulphur-impregnated paper",
+   "type_original": "Сѣры всякой и сѣрнаго цвѣта, а также бумаги, пропитанной сѣрою",
+   "tariff_article": "13",
+   "category": "Raw material",
+   "raw_material": true,
+   "partner": null,
+   "frontier": "Transcaucasia (Asian)",
+   "quantity": 117,
+   "unit": "pud",
+   "value_rubles": 526,
+   "ruble": "not stated",
+   "entry": "Trade",
+   "source": "1870-pt2_Obzor_uc1.c2630410.pdf pp.45-46 (printed 22-23), Табл. № 5, Выпускъ изъ таможень всѣхъ вообще иностранныхъ товаровъ по Азіятской границѣ за 1870 г., Раздѣлъ первый (тарифъ 1868 г.)",
+   "note": "Printed 117 pud 23 funt (funt not carried in quantity). Duty 12 rub 27 kop. Astrakhan, Kiakhta and Amur columns '—'; ВСЕГО equals Transcaucasia. Unlike 1868-69 (value only, tariff 1865 art.51), quantity is now printed."
+  },
+  {
+   "type": "Chile saltpetre (sodium nitrate)",
+   "type_original": "Натра азотнокислаго или чилійской селитры и проч.",
+   "tariff_article": "132",
+   "category": "Raw material",
+   "raw_material": true,
+   "partner": null,
+   "frontier": "Transcaucasia (Asian)",
+   "quantity": 5,
+   "unit": "funt",
+   "value_rubles": 1,
+   "ruble": "not stated",
+   "entry": "Trade",
+   "source": "1870-pt2_Obzor_uc1.c2630410.pdf pp.55-56 (printed 32-33), Табл. № 5, Выпускъ изъ таможень всѣхъ вообще иностранныхъ товаровъ по Азіятской границѣ за 1870 г., Раздѣлъ первый (тарифъ 1868 г.)",
+   "note": "Printed 0 pud ('—') 5 funt, 1 rub, duty 1 kop: a token quantity. Entered as 5 funt as printed. Other columns '—'; ВСЕГО equals Transcaucasia."
+  },
+  {
+   "type": "Edged weapons, sabre blades and firearms (combined article)",
+   "type_original": "Оружія бѣлаго, клинковъ сабельныхъ и всякихъ другихъ, огнестрѣльнаго оружія и проч.",
+   "tariff_article": "171",
+   "category": "Small arms",
+   "raw_material": false,
+   "partner": null,
+   "frontier": "Transcaucasia (Asian)",
+   "quantity": 12,
+   "unit": "pud",
+   "value_rubles": 1686,
+   "ruble": "not stated",
+   "entry": "Trade",
+   "source": "1870-pt2_Obzor_uc1.c2630410.pdf pp.59-60 (printed 36-37), Табл. № 5, Выпускъ изъ таможень всѣхъ вообще иностранныхъ товаровъ по Азіятской границѣ за 1870 г., Раздѣлъ первый (тарифъ 1868 г.)",
+   "note": "Printed 12 pud 7 funt, 1,686 rub, duty 219 rub 15 kop. 1868 tariff art.171 combines edged weapons and firearms, no split. Other columns '—'; ВСЕГО equals Transcaucasia."
+  }
+ ],
+ "exports": [],
+ "totals": [
+  {
+   "list": "imports",
+   "type": "Sulphur (art. 13)",
+   "quantity": 117,
+   "value_rubles": 526,
+   "source": "p.46 Табл. 5, ВСЕГО column (117 pud 23 funt)"
+  },
+  {
+   "list": "imports",
+   "type": "Chile saltpetre (art. 132)",
+   "quantity": null,
+   "value_rubles": 1,
+   "source": "p.56 Табл. 5, ВСЕГО column (— pud 5 funt)"
+  },
+  {
+   "list": "imports",
+   "type": "Arms (art. 171)",
+   "quantity": 12,
+   "value_rubles": 1686,
+   "source": "p.60 Табл. 5, ВСЕГО column (12 pud 7 funt)"
+  }
+ ],
+ "check": "Transcaucasia rows equal the printed ВСЕГО for all three articles (pud, funt, rubles, duty); Astrakhan, Kiakhta and Amur columns blank.",
+ "year_notes": [
+  "Only Part II (Asian frontier trade) of the 1870 volume is in the source set; European-frontier trade is missing, so 1870 figures are NOT national totals.",
+  "Part II now uses the 1868 tariff numbering (art.13 sulphur, 132 Chile saltpetre, 171 arms), unlike 1868-69 Part II (1865 tariff, art.51). Quantities are printed this year.",
+  "Imports checked in Табл. 5 (pp.44-71): only sulphur art.13, Chile saltpetre art.132 (5 funt) and arms art.171 (12 pud 7 funt, 1,686 rub, all via Transcaucasia). No gunpowder, cartridge or cannon lines. Saltpetred tinder art.31 (4 pud 5 funt, 22 rub) and nitric acid art.136 not recorded.",
+  "Exports checked in Табл. 2 (142 items, pp.28-34): no arms, ammunition, sulphur or saltpetre lines (lead art.61 not recorded).",
+  "Табл. 9 (confiscated goods, p.80) and Табл. 10 (transit through Transcaucasia, p.82) list no arms; in 1869 Табл. 10 had 365 rub of firearms in transit to Persia, none this year. Табл. 7 (imports by country) has no arms or sulphur lines.",
+  "Ruble type not stated in the volume; left as printed."
+ ]
+}
