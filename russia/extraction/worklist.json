@@ -1,0 +1,596 @@
+[
+ {
+  "task": "A",
+  "year": 1822,
+  "files": [
+   "1822_GosVneshTorg_nyp.33433105213254.pdf"
+  ],
+  "note": ""
+ },
+ {
+  "task": "A",
+  "year": 1823,
+  "files": [
+   "1823_GosVneshTorg_nyp.33433105213403.pdf"
+  ],
+  "note": ""
+ },
+ {
+  "task": "A",
+  "year": 1824,
+  "files": [
+   "1824-1827_1829_GosVneshTorg_uc1.c2630395.pdf"
+  ],
+  "note": "multi-year volume 1824-1827 and 1829; take only this year's section"
+ },
+ {
+  "task": "A",
+  "year": 1825,
+  "files": [
+   "1824-1827_1829_GosVneshTorg_uc1.c2630395.pdf"
+  ],
+  "note": "multi-year volume 1824-1827 and 1829; take only this year's section"
+ },
+ {
+  "task": "A",
+  "year": 1826,
+  "files": [
+   "1824-1827_1829_GosVneshTorg_uc1.c2630395.pdf"
+  ],
+  "note": "multi-year volume 1824-1827 and 1829; take only this year's section"
+ },
+ {
+  "task": "A",
+  "year": 1827,
+  "files": [
+   "1824-1827_1829_GosVneshTorg_uc1.c2630395.pdf"
+  ],
+  "note": "multi-year volume 1824-1827 and 1829; take only this year's section"
+ },
+ {
+  "task": "A",
+  "year": 1829,
+  "files": [
+   "1824-1827_1829_GosVneshTorg_uc1.c2630395.pdf"
+  ],
+  "note": "multi-year volume 1824-1827 and 1829; take only this year's section"
+ },
+ {
+  "task": "A",
+  "year": 1828,
+  "files": [
+   "1828_GosVneshTorg_uc1.c2630396.pdf"
+  ],
+  "note": ""
+ },
+ {
+  "task": "A",
+  "year": 1836,
+  "files": [
+   "1836-39_Obzor_uc1.c2630397.pdf"
+  ],
+  "note": "multi-year volume 1836-39"
+ },
+ {
+  "task": "A",
+  "year": 1837,
+  "files": [
+   "1836-39_Obzor_uc1.c2630397.pdf"
+  ],
+  "note": "multi-year volume 1836-39"
+ },
+ {
+  "task": "A",
+  "year": 1838,
+  "files": [
+   "1836-39_Obzor_uc1.c2630397.pdf"
+  ],
+  "note": "multi-year volume 1836-39"
+ },
+ {
+  "task": "A",
+  "year": 1839,
+  "files": [
+   "1836-39_Obzor_uc1.c2630397.pdf"
+  ],
+  "note": "multi-year volume 1836-39"
+ },
+ {
+  "task": "A",
+  "year": 1841,
+  "files": [
+   "1841_Obzor_uc1.c2630398.pdf"
+  ],
+  "note": ""
+ },
+ {
+  "task": "A",
+  "year": 1843,
+  "files": [
+   "1843-45_Obzor_uc1.c2630399.pdf"
+  ],
+  "note": "multi-year volume 1843-45"
+ },
+ {
+  "task": "A",
+  "year": 1844,
+  "files": [
+   "1843-45_Obzor_uc1.c2630399.pdf"
+  ],
+  "note": "multi-year volume 1843-45"
+ },
+ {
+  "task": "A",
+  "year": 1845,
+  "files": [
+   "1843-45_Obzor_uc1.c2630399.pdf"
+  ],
+  "note": "multi-year volume 1843-45"
+ },
+ {
+  "task": "A",
+  "year": 1847,
+  "files": [
+   "1847-50_Obzor_uc1.c2630400.pdf"
+  ],
+  "note": "multi-year volume 1847-50"
+ },
+ {
+  "task": "A",
+  "year": 1848,
+  "files": [
+   "1847-50_Obzor_uc1.c2630400.pdf"
+  ],
+  "note": "multi-year volume 1847-50"
+ },
+ {
+  "task": "A",
+  "year": 1849,
+  "files": [
+   "1847-50_Obzor_uc1.c2630400.pdf"
+  ],
+  "note": "multi-year volume 1847-50"
+ },
+ {
+  "task": "A",
+  "year": 1850,
+  "files": [
+   "1847-50_Obzor_uc1.c2630400.pdf"
+  ],
+  "note": "multi-year volume 1847-50"
+ },
+ {
+  "task": "A",
+  "year": 1851,
+  "files": [
+   "1851-1854_GosVneshTorg_uc1.c2630401.pdf"
+  ],
+  "note": "multi-year volume 1851-1854"
+ },
+ {
+  "task": "A",
+  "year": 1852,
+  "files": [
+   "1851-1854_GosVneshTorg_uc1.c2630401.pdf"
+  ],
+  "note": "multi-year volume 1851-1854"
+ },
+ {
+  "task": "A",
+  "year": 1853,
+  "files": [
+   "1851-1854_GosVneshTorg_uc1.c2630401.pdf"
+  ],
+  "note": "multi-year volume 1851-1854"
+ },
+ {
+  "task": "B",
+  "year": 1854,
+  "files": [
+   "1851-1854_GosVneshTorg_uc1.c2630401.pdf",
+   "1854-57_Obzor_uiug.30112064438705.pdf"
+  ],
+  "note": "in both volumes; use the first, check against the second"
+ },
+ {
+  "task": "B",
+  "year": 1855,
+  "files": [
+   "1855-57_Obzor_uc1.c2630402.pdf",
+   "1854-57_Obzor_uiug.30112064438705.pdf",
+   "1855_Obzor_coo.31924112657287.pdf"
+  ],
+  "note": "three copies; use the first, the others only for unreadable pages"
+ },
+ {
+  "task": "B",
+  "year": 1856,
+  "files": [
+   "1855-57_Obzor_uc1.c2630402.pdf",
+   "1854-57_Obzor_uiug.30112064438705.pdf"
+  ],
+  "note": "in both volumes; use the first, the second for unreadable pages"
+ },
+ {
+  "task": "B",
+  "year": 1857,
+  "files": [
+   "1855-57_Obzor_uc1.c2630402.pdf",
+   "1854-57_Obzor_uiug.30112064438705.pdf"
+  ],
+  "note": "in both volumes; use the first, the second for unreadable pages"
+ },
+ {
+  "task": "B",
+  "year": 1859,
+  "files": [
+   "1859-60_Obzor_uc1.c2630403.pdf"
+  ],
+  "note": "multi-year volume 1859-60"
+ },
+ {
+  "task": "B",
+  "year": 1860,
+  "files": [
+   "1859-60_Obzor_uc1.c2630403.pdf"
+  ],
+  "note": "multi-year volume 1859-60"
+ },
+ {
+  "task": "B",
+  "year": 1866,
+  "files": [
+   "1866-pt2_Obzor_uc1.c2630404.pdf"
+  ],
+  "note": "PART 2 ONLY (Asian frontier trade); European-frontier part not in the source set"
+ },
+ {
+  "task": "B",
+  "year": 1867,
+  "files": [
+   "1867-pt1_Obzor_uc1.c2630405.pdf"
+  ],
+  "note": "PART 1 ONLY; the other part is not in the source set"
+ },
+ {
+  "task": "B",
+  "year": 1868,
+  "files": [
+   "1868-pt2_Obzor_uc1.c2630407.pdf"
+  ],
+  "note": "PART 2 ONLY (Asian frontier trade); European-frontier part not in the source set"
+ },
+ {
+  "task": "B",
+  "year": 1869,
+  "files": [
+   "1869-pt1_Obzor_uc1.c2630408.pdf",
+   "1869-pt2_Obzor_uc1.c2630409.pdf",
+   "1869-pt2_Vidy_uc1.d0007597206.pdf"
+  ],
+  "note": "part 1 and part 2 (two copies of part 2; use the Obzor copy, the Vidy copy for unreadable pages)"
+ },
+ {
+  "task": "B",
+  "year": 1870,
+  "files": [
+   "1870-pt2_Obzor_uc1.c2630410.pdf"
+  ],
+  "note": "PART 2 ONLY"
+ },
+ {
+  "task": "B",
+  "year": 1871,
+  "files": [
+   "1871-pt1_Obzor_uc1.c2630411.pdf"
+  ],
+  "note": "PART 1 ONLY"
+ },
+ {
+  "task": "B",
+  "year": 1872,
+  "files": [
+   "1872-pt1_Obzor_uc1.c2630412.pdf"
+  ],
+  "note": "PART 1 ONLY"
+ },
+ {
+  "task": "B",
+  "year": 1873,
+  "files": [
+   "1873_Obzor_uc1.c2630413.pdf"
+  ],
+  "note": ""
+ },
+ {
+  "task": "B",
+  "year": 1875,
+  "files": [
+   "1875_Obzor_uc1.c2630415.pdf"
+  ],
+  "note": ""
+ },
+ {
+  "task": "B",
+  "year": 1876,
+  "files": [
+   "1876_Obzor_uc1.c2630416.pdf",
+   "1876_Izvlechenie-Obzor_hvd.32044115166837.pdf"
+  ],
+  "note": "full volume plus an extract; use the full volume"
+ },
+ {
+  "task": "B",
+  "year": 1884,
+  "files": [
+   "1884-1890_Svedeniia_hvd.32044099720328.pdf"
+  ],
+  "note": "NO ANNUAL VOLUME: use the monthly bulletin Svedeniia o vneshnei torgovle; take the December / full-year cumulative figures only"
+ },
+ {
+  "task": "C",
+  "year": 1885,
+  "files": [
+   "1885_Obzor_uiug.30112106516666.pdf"
+  ],
+  "note": ""
+ },
+ {
+  "task": "C",
+  "year": 1886,
+  "files": [
+   "1884-1890_Svedeniia_hvd.32044099720328.pdf"
+  ],
+  "note": "NO ANNUAL VOLUME: use the monthly bulletin; take the December / full-year cumulative figures only"
+ },
+ {
+  "task": "C",
+  "year": 1887,
+  "files": [
+   "1884-1890_Svedeniia_hvd.32044099720328.pdf"
+  ],
+  "note": "NO ANNUAL VOLUME: use the monthly bulletin; take the December / full-year cumulative figures only"
+ },
+ {
+  "task": "C",
+  "year": 1888,
+  "files": [
+   "1884-1890_Svedeniia_hvd.32044099720328.pdf"
+  ],
+  "note": "NO ANNUAL VOLUME: use the monthly bulletin; take the December / full-year cumulative figures only"
+ },
+ {
+  "task": "C",
+  "year": 1889,
+  "files": [
+   "1884-1890_Svedeniia_hvd.32044099720328.pdf"
+  ],
+  "note": "NO ANNUAL VOLUME: use the monthly bulletin; take the December / full-year cumulative figures only"
+ },
+ {
+  "task": "C",
+  "year": 1890,
+  "files": [
+   "1890_Obzor_uc1.c2630422.pdf",
+   "1884-1890_Svedeniia_hvd.32044099720328.pdf"
+  ],
+  "note": "Obzor may cover the European frontier only; if so, take Asian-frontier arms from the bulletin's full-year figures"
+ },
+ {
+  "task": "C",
+  "year": 1891,
+  "files": [
+   "1891_Obzor_uc1.c2630423.pdf",
+   "1891-1896_Svedeniia_hvd.32044099720203.pdf"
+  ],
+  "note": "annual Obzor first; bulletin only for gaps"
+ },
+ {
+  "task": "C",
+  "year": 1892,
+  "files": [
+   "1892_Obzor_uc1.c2723728.pdf",
+   "1891-1896_Svedeniia_hvd.32044099720203.pdf"
+  ],
+  "note": "annual Obzor first; bulletin only for gaps"
+ },
+ {
+  "task": "C",
+  "year": 1893,
+  "files": [
+   "1893_Obzor_uc1.c2630424.pdf",
+   "1891-1896_Svedeniia_hvd.32044099720203.pdf"
+  ],
+  "note": "annual Obzor first; bulletin only for gaps"
+ },
+ {
+  "task": "C",
+  "year": 1894,
+  "files": [
+   "1894_Obzor_uc1.c2723729.pdf",
+   "1891-1896_Svedeniia_hvd.32044099720203.pdf"
+  ],
+  "note": "annual Obzor first; bulletin only for gaps"
+ },
+ {
+  "task": "C",
+  "year": 1895,
+  "files": [
+   "1895_Obzor_uc1.c2630425.pdf",
+   "1891-1896_Svedeniia_hvd.32044099720203.pdf"
+  ],
+  "note": "annual Obzor first; bulletin only for gaps"
+ },
+ {
+  "task": "C",
+  "year": 1896,
+  "files": [
+   "1896_Obzor_uc1.c2630427.pdf",
+   "1896_VneshTorg_hvd.32044082176843.pdf",
+   "1891-1896_Svedeniia_hvd.32044099720203.pdf"
+  ],
+  "note": "annual Obzor first; bulletin only for gaps"
+ },
+ {
+  "task": "C",
+  "year": 1897,
+  "files": [
+   "1897_Obzor_uc1.c2630426.pdf",
+   "1897-1899_Svedeniia_hvd.32044099720211.pdf"
+  ],
+  "note": "annual Obzor first; bulletin only for gaps"
+ },
+ {
+  "task": "C",
+  "year": 1898,
+  "files": [
+   "1898_Obzor_uc1.c2630428.pdf",
+   "1897-1899_Svedeniia_hvd.32044099720211.pdf"
+  ],
+  "note": "annual Obzor first; bulletin only for gaps"
+ },
+ {
+  "task": "C",
+  "year": 1899,
+  "files": [
+   "1899_Obzor_uc1.c2630429.pdf",
+   "1897-1899_Svedeniia_hvd.32044099720211.pdf"
+  ],
+  "note": "annual Obzor first; bulletin only for gaps"
+ },
+ {
+  "task": "D",
+  "year": 1900,
+  "files": [
+   "1900_Obzor_uc1.c2630430.pdf",
+   "1900-1902_Svedeniia_hvd.32044099720229.pdf"
+  ],
+  "note": ""
+ },
+ {
+  "task": "D",
+  "year": 1901,
+  "files": [
+   "1900-1902_Svedeniia_hvd.32044099720229.pdf"
+  ],
+  "note": "The annual Obzor for this year (over 400 MB) is only on Hinson's PC, not in the project folder. Use the bulletin's full-year figures; MSU yearly_trade table gives national totals to check"
+ },
+ {
+  "task": "D",
+  "year": 1902,
+  "files": [
+   "1900-1902_Svedeniia_hvd.32044099720229.pdf",
+   "1902-no1-2_Svedeniia_uiug.30112106516641.pdf"
+  ],
+  "note": "The annual Obzor for this year (over 400 MB) is only on Hinson's PC, not in the project folder. Use the bulletin's full-year figures; MSU yearly_trade table gives national totals to check"
+ },
+ {
+  "task": "D",
+  "year": 1903,
+  "files": [
+   "1903_Obzor_uc1.c2630433.pdf",
+   "1903-1904_Svedeniia_hvd.32044099720310.pdf"
+  ],
+  "note": ""
+ },
+ {
+  "task": "D",
+  "year": 1904,
+  "files": [
+   "1904_Obzor_uc1.c2630434.pdf",
+   "1903-1904_Svedeniia_hvd.32044099720310.pdf"
+  ],
+  "note": ""
+ },
+ {
+  "task": "D",
+  "year": 1905,
+  "files": [
+   "1905_Obzor_uc1.c2630435.pdf"
+  ],
+  "note": "1905-1906 bulletin is only on Hinson's PC"
+ },
+ {
+  "task": "D",
+  "year": 1906,
+  "files": [
+   "1906_Obzor_uc1.c2630436.pdf",
+   "1906-pt1_Obzor_coo.31924112657279.pdf",
+   "1906-pt3_Obzor_coo.31924112657261.pdf"
+  ],
+  "note": "full volume plus parts 1 and 3 of a second edition; use the full volume"
+ },
+ {
+  "task": "D",
+  "year": 1907,
+  "files": [
+   "1907_Obzor_uc1.c2632129.pdf",
+   "1907-1909_Svedeniia_hvd.32044099720336.pdf"
+  ],
+  "note": ""
+ },
+ {
+  "task": "D",
+  "year": 1908,
+  "files": [
+   "1908_Obzor_uc1.c2632130.pdf",
+   "1908-pt1_Obzor_coo.31924112657253.pdf",
+   "1908-pt2_Obzor_coo.31924112657337.pdf",
+   "1908-pt3_Obzor_coo.31924112657329.pdf"
+  ],
+  "note": "full volume plus 3 parts of a second copy; use the full volume"
+ },
+ {
+  "task": "D",
+  "year": 1909,
+  "files": [
+   "1909-pt1_Obzor_uiug.30112032670728.pdf",
+   "1907-1909_Svedeniia_hvd.32044099720336.pdf",
+   "1909-no1-2_Svedeniia_uiug.30112106516658.pdf"
+  ],
+  "note": "Obzor PART 1 ONLY; fill the rest from the bulletin's full-year figures if it gives them"
+ },
+ {
+  "task": "D",
+  "year": 1910,
+  "files": [
+   "1910-pt2_Obzor_uc1.c2632128.pdf",
+   "1910-1913_Svedeniia_hvd.32044099720245.pdf"
+  ],
+  "note": "Obzor PART 2 ONLY; fill the rest from the bulletin"
+ },
+ {
+  "task": "D",
+  "year": 1911,
+  "files": [
+   "1911-pt2_Obzor_uiug.30112106516690.pdf",
+   "1910-1913_Svedeniia_hvd.32044099720245.pdf"
+  ],
+  "note": "Obzor PART 2 ONLY; fill the rest from the bulletin"
+ },
+ {
+  "task": "D",
+  "year": 1912,
+  "files": [
+   "1910-1913_Svedeniia_hvd.32044099720245.pdf"
+  ],
+  "note": "NO ANNUAL VOLUME: use the monthly bulletin's December / full-year cumulative figures"
+ },
+ {
+  "task": "D",
+  "year": 1913,
+  "files": [
+   "1910-1913_Svedeniia_hvd.32044099720245.pdf"
+  ],
+  "note": "NO ANNUAL VOLUME: use the monthly bulletin's December / full-year cumulative figures"
+ },
+ {
+  "task": "D",
+  "year": 1914,
+  "files": [
+   "1914-pt2_Obzor_uc1.c2632127.pdf",
+   "1914-1916_Svedeniia_hvd.32044099720344.pdf"
+  ],
+  "note": "Obzor PART 2 ONLY; fill the rest from the bulletin"
+ }
+]
