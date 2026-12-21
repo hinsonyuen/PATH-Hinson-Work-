@@ -1,0 +1,141 @@
+{
+ "year": 1847,
+ "task": "A",
+ "files": [
+  "1847-50_Obzor_uc1.c2630400.pdf"
+ ],
+ "processed_at": "2026-12-21 20:22 UTC",
+ "partial": false,
+ "resume": "",
+ "imports": [
+  {
+   "type": "Sodium nitrate (Chile saltpetre)",
+   "type_original": "Натру селитрокислаго",
+   "tariff_article": null,
+   "category": "Raw material",
+   "raw_material": true,
+   "partner": null,
+   "frontier": "Baltic Sea",
+   "quantity": 39352,
+   "unit": "pud",
+   "value_rubles": 84213,
+   "ruble": "silver",
+   "entry": "Trade",
+   "source": "1847-50_Obzor_uc1.c2630400.pdf p.57 (printed p.28), IV. Общій видъ привозной торговли за 1847 годъ, по Европейской торговлѣ (Asian columns and Всего вообще p.58, printed p.29)",
+   "note": "Listed under Москотильныхъ товаровъ (drugs and chemicals)."
+  },
+  {
+   "type": "Sodium nitrate (Chile saltpetre)",
+   "type_original": "Натру селитрокислаго",
+   "tariff_article": null,
+   "category": "Raw material",
+   "raw_material": true,
+   "partner": null,
+   "frontier": "Western land frontier (European)",
+   "quantity": 1,
+   "unit": "pud",
+   "value_rubles": 20,
+   "ruble": "silver",
+   "entry": "Trade",
+   "source": "1847-50_Obzor_uc1.c2630400.pdf p.57 (printed p.28), IV. Общій видъ привозной торговли за 1847 годъ, по Европейской торговлѣ (Asian columns and Всего вообще p.58, printed p.29)",
+   "note": "Listed under Москотильныхъ товаровъ (drugs and chemicals)."
+  },
+  {
+   "type": "Sulphur, unrefined",
+   "type_original": "Сѣры неочищенной",
+   "tariff_article": null,
+   "category": "Raw material",
+   "raw_material": true,
+   "partner": null,
+   "frontier": "Baltic Sea",
+   "quantity": 31862,
+   "unit": "pud",
+   "value_rubles": 28350,
+   "ruble": "silver",
+   "entry": "Trade",
+   "source": "1847-50_Obzor_uc1.c2630400.pdf p.57 (printed p.28), IV. Общій видъ привозной торговли за 1847 годъ, по Европейской торговлѣ (Asian columns and Всего вообще p.58, printed p.29)",
+   "note": "Listed under Москотильныхъ товаровъ (drugs and chemicals)."
+  },
+  {
+   "type": "Sulphur, unrefined",
+   "type_original": "Сѣры неочищенной",
+   "tariff_article": null,
+   "category": "Raw material",
+   "raw_material": true,
+   "partner": null,
+   "frontier": "Black Sea and Sea of Azov",
+   "quantity": 8928,
+   "unit": "pud",
+   "value_rubles": 8560,
+   "ruble": "silver",
+   "entry": "Trade",
+   "source": "1847-50_Obzor_uc1.c2630400.pdf p.57 (printed p.28), IV. Общій видъ привозной торговли за 1847 годъ, по Европейской торговлѣ (Asian columns and Всего вообще p.58, printed p.29)",
+   "note": "Listed under Москотильныхъ товаровъ (drugs and chemicals)."
+  }
+ ],
+ "exports": [
+  {
+   "type": "Military stores",
+   "type_original": "Воинскихъ снарядовъ",
+   "tariff_article": null,
+   "category": "Other military",
+   "raw_material": false,
+   "partner": null,
+   "frontier": "Western land frontier (European)",
+   "quantity": null,
+   "unit": null,
+   "value_rubles": 205,
+   "ruble": "silver",
+   "entry": "Trade",
+   "source": "1847-50_Obzor_uc1.c2630400.pdf p.47 (printed p.18), III. Общій видъ отвозной торговли за 1847 годъ, Разныхъ товаровъ, по Европейской торговлѣ (Asian columns and Всего вообще p.48, printed p.19)",
+   "note": "Value only, no quantity printed. In usage of the period 'воинскіе снаряды' can mean military equipment in general as well as projectiles, so entered as Other military, not Ammunition; contents and destination not stated."
+  },
+  {
+   "type": "Military stores",
+   "type_original": "Воинскихъ снарядовъ",
+   "tariff_article": null,
+   "category": "Other military",
+   "raw_material": false,
+   "partner": null,
+   "frontier": "Black Sea and Sea of Azov",
+   "quantity": null,
+   "unit": null,
+   "value_rubles": 11434,
+   "ruble": "silver",
+   "entry": "Trade",
+   "source": "1847-50_Obzor_uc1.c2630400.pdf p.47 (printed p.18), III. Общій видъ отвозной торговли за 1847 годъ, Разныхъ товаровъ, по Европейской торговлѣ (Asian columns and Всего вообще p.48, printed p.19)",
+   "note": "Value only, no quantity printed. In usage of the period 'воинскіе снаряды' can mean military equipment in general as well as projectiles, so entered as Other military, not Ammunition; contents and destination not stated."
+  }
+ ],
+ "totals": [
+  {
+   "list": "imports",
+   "type": "Sodium nitrate (Chile saltpetre)",
+   "quantity": 39353,
+   "value_rubles": 84233,
+   "source": "p.57 European Итого = p.58 Всего вообще"
+  },
+  {
+   "list": "imports",
+   "type": "Sulphur, unrefined",
+   "quantity": 40790,
+   "value_rubles": 36910,
+   "source": "p.57 European Итого = p.58 Всего вообще"
+  },
+  {
+   "list": "exports",
+   "type": "Military stores",
+   "quantity": null,
+   "value_rubles": 11639,
+   "source": "p.47 European Итого = p.48 Всего вообще"
+  }
+ ],
+ "check": "Frontier rows match printed totals: sodium nitrate 39352 + 1 = 39353 pud, 84213 + 20 = 84233 rub; unrefined sulphur 31862 + 8928 = 40790 pud, 28350 + 8560 = 36910 rub; military stores exports 205 + 11434 = 11639 rub. No Asian trade in any of the three, so European Итого = Всего вообще. Read at 300 dpi.",
+ "year_notes": [
+  "Multi-year volume 1847-50; 1847 section is PDF pp.10-235 (title page p.10, tables from p.30). Import table IV pp.51-66, export table III pp.39-48, both by frontier; partner 'Not specified'. The by-country and by-customs-house tables list only principal goods and fold these articles into 'Москотильныхъ товаровъ' or 'Прочихъ товаровъ', so no country split exists.",
+  "Ruble: silver (the 1847 narrative gives figures in 'руб. сер.').",
+  "The goods list is more detailed than in 1836-45: quantities in pud are printed again, sulphur is now named 'unrefined' (неочищенной), and sodium nitrate has its own line. The sulphur total (36,910 rub) is therefore not strictly comparable with the undivided 'Сѣры' of 1845 (142,776 rub); refined sulphur, if imported, would be hidden in 'разныхъ' (other drugs and chemicals).",
+  "First arms-related export line found in range A: 'Воинскихъ снарядовъ', 11,639 silver rub, nearly all (11,434) over the Black Sea and Sea of Azov.",
+  "No gunpowder, firearms, edged weapons, cannon, shot or potassium saltpetre lines: goods lists of all import and export pages were read by eye, as were the Poland (pp.129-130) and Finland (pp.133-134) tables. Lead (свинецъ) not recorded per rules. 1846 volume is not in the source set."
+ ]
+}
