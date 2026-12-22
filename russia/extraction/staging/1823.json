@@ -1,0 +1,124 @@
+{
+ "year": 1823,
+ "task": "A",
+ "files": [
+  "1823_GosVneshTorg_nyp.33433105213403.pdf"
+ ],
+ "processed_at": "2026-12-21 05:23 UTC",
+ "partial": false,
+ "resume": "",
+ "imports": [
+  {
+   "type": "Sulphur, refined",
+   "type_original": "Сѣры чищеной",
+   "tariff_article": null,
+   "category": "Raw material",
+   "raw_material": true,
+   "partner": null,
+   "frontier": "Baltic Sea",
+   "quantity": 9775,
+   "unit": "pud",
+   "value_rubles": 34742,
+   "ruble": "assignat",
+   "entry": "Trade",
+   "source": "1823_GosVneshTorg_nyp.33433105213403.pdf p.55 (printed p.42), III. Общій видъ привозной торговли за 1823 годъ, по Европейской торговлѣ",
+   "note": "Printed 9775 pud 27½ funt; funt not converted."
+  },
+  {
+   "type": "Sulphur, refined",
+   "type_original": "Сѣры чищеной",
+   "tariff_article": null,
+   "category": "Raw material",
+   "raw_material": true,
+   "partner": null,
+   "frontier": "Western land frontier (European)",
+   "quantity": 1,
+   "unit": "pud",
+   "value_rubles": 30,
+   "ruble": "assignat",
+   "entry": "Trade",
+   "source": "1823_GosVneshTorg_nyp.33433105213403.pdf p.55 (printed p.42), III. Общій видъ привозной торговли за 1823 годъ, по Европейской торговлѣ",
+   "note": "Printed 1 pud 1¼ funt."
+  },
+  {
+   "type": "Sulphur, refined",
+   "type_original": "Сѣры чищеной",
+   "tariff_article": null,
+   "category": "Raw material",
+   "raw_material": true,
+   "partner": null,
+   "frontier": "Black Sea and Sea of Azov",
+   "quantity": 5876,
+   "unit": "pud",
+   "value_rubles": 18326,
+   "ruble": "assignat",
+   "entry": "Trade",
+   "source": "1823_GosVneshTorg_nyp.33433105213403.pdf p.55 (printed p.42), III. Общій видъ привозной торговли за 1823 годъ, по Европейской торговлѣ",
+   "note": "Printed 5876 pud 2 funt."
+  }
+ ],
+ "exports": [
+  {
+   "type": "Saltpetre",
+   "type_original": "Селитры",
+   "tariff_article": null,
+   "category": "Raw material",
+   "raw_material": true,
+   "partner": null,
+   "frontier": "Western land frontier (European)",
+   "quantity": 3762,
+   "unit": "pud",
+   "value_rubles": 37603,
+   "ruble": "assignat",
+   "entry": "Trade",
+   "source": "1823_GosVneshTorg_nyp.33433105213403.pdf p.73 (printed p.60), IV. Общій видъ отвозной торговли за 1823 годъ, по Европейской торговлѣ",
+   "note": "Printed 3762 pud 6 funt. Only frontier with saltpetre exports; no Asian exports (p.74)."
+  },
+  {
+   "type": "Saltpetre",
+   "type_original": "Селитры",
+   "tariff_article": null,
+   "category": "Raw material",
+   "raw_material": true,
+   "partner": "Kingdom of Poland",
+   "frontier": null,
+   "quantity": 1265,
+   "unit": "pud",
+   "value_rubles": 19440,
+   "ruble": "assignat",
+   "entry": "Trade",
+   "source": "1823_GosVneshTorg_nyp.33433105213403.pdf p.92 (printed p.79), VIII.B Вѣдомость о вывезенныхъ въ Царство Польское сырыхъ товарахъ и мануфактурныхъ издѣліяхъ Россійскаго произведенія, безъ платежа пошлинъ",
+   "note": "Printed 1265 pud 12½ funt. Separate duty-free table of trade with the Kingdom of Poland; NOT included in the general export table IV total (3762 pud 6 funt). Do not add to the frontier row when computing Empire foreign trade."
+  }
+ ],
+ "totals": [
+  {
+   "list": "imports",
+   "type": "Sulphur, refined",
+   "quantity": "15652 pud 30¾ funt",
+   "value_rubles": 53098,
+   "source": "p.55 И того (European) and p.56 Всего вообще"
+  },
+  {
+   "list": "exports",
+   "type": "Saltpetre",
+   "quantity": "3762 pud 6 funt",
+   "value_rubles": 37603,
+   "source": "p.73 И того (European) and p.74 Всего вообще"
+  },
+  {
+   "list": "exports",
+   "type": "Saltpetre (Kingdom of Poland table)",
+   "quantity": "1265 pud 12½ funt",
+   "value_rubles": 19440,
+   "source": "p.92 VIII.B (single row; table Всего 1,556,763 rub covers all goods)"
+  }
+ ],
+ "check": "Frontier rows match printed totals: sulphur refined imports 9775-27½ + 1-1¼ + 5876-2 = 15652 pud 30¾ funt, 34742+30+18326 = 53098 rub (= Всего вообще, no Asian imports); saltpetre exports single Western land row = Всего вообще 3762 pud 6 funt, 37603 rub. Poland row is from a separate table with no article total to check.",
+ "year_notes": [
+  "1823 volume (Gosudarstvennaia vneshniaia torgovlia 1823), same layout as 1822: no tables by country; figures from general import (III) and export (IV) tables by frontier, partner 'Not specified'. Ruble type not stated on the tables; entered as assignat, following the 1822 volume which states values 'по цѣнѣ на ассигнаціи'.",
+  "Unlike 1822, the 1823 import table has no rows for unrefined sulphur (Сѣры нечищеной) or saltpetre, and the export table has no lead-shot (Дроби) row. No firearms, edged weapons, gunpowder or cannon appear as articles in III, IV, the transit tables (VII, pp.85-88), the Kingdom of Poland tables (VIII, pp.91-92) or the Finland tables (IX, pp.95-96).",
+  "Saltpetre exported to the Kingdom of Poland (VIII.B) is recorded as its own row with partner 'Kingdom of Poland'; it is outside the general export total.",
+  "Section X (by customs house) and XI (St Petersburg port) repeat these articles and were not added, to avoid double counting."
+ ]
+}

@@ -1,0 +1,84 @@
+{
+ "year": 1824,
+ "task": "A",
+ "files": [
+  "1824-1827_1829_GosVneshTorg_uc1.c2630395.pdf"
+ ],
+ "processed_at": "2026-12-21 06:25 UTC",
+ "partial": false,
+ "resume": "",
+ "imports": [
+  {
+   "type": "Sulphur",
+   "type_original": "Сѣры",
+   "tariff_article": null,
+   "category": "Raw material",
+   "raw_material": true,
+   "partner": null,
+   "frontier": "Baltic Sea",
+   "quantity": 3819,
+   "unit": "pud",
+   "value_rubles": 12247,
+   "ruble": "assignat",
+   "entry": "Trade",
+   "source": "1824-1827_1829_GosVneshTorg_uc1.c2630395.pdf p.33 (printed p.18), IV. Общій видъ привозной торговли за 1824 годъ, по Европейской торговлѣ",
+   "note": "Printed 3819 pud (no funt)."
+  },
+  {
+   "type": "Sulphur",
+   "type_original": "Сѣры",
+   "tariff_article": null,
+   "category": "Raw material",
+   "raw_material": true,
+   "partner": null,
+   "frontier": "Black Sea and Sea of Azov",
+   "quantity": 2305,
+   "unit": "pud",
+   "value_rubles": 5516,
+   "ruble": "assignat",
+   "entry": "Trade",
+   "source": "1824-1827_1829_GosVneshTorg_uc1.c2630395.pdf p.33 (printed p.18), IV. Общій видъ привозной торговли за 1824 годъ, по Европейской торговлѣ",
+   "note": "Printed 2305 pud 32 funt; funt not converted."
+  },
+  {
+   "type": "Saltpetre",
+   "type_original": "Селитры",
+   "tariff_article": null,
+   "category": "Raw material",
+   "raw_material": true,
+   "partner": "Grand Duchy of Finland",
+   "frontier": null,
+   "quantity": 3050,
+   "unit": "pud",
+   "value_rubles": 28590,
+   "ruble": "assignat",
+   "entry": "Trade",
+   "source": "1824-1827_1829_GosVneshTorg_uc1.c2630395.pdf p.55 (printed p.36), XI.A Вѣдомость о привезенныхъ товарахъ изъ Финляндіи за 1824 годъ",
+   "note": "Printed 3050 pud 13 funt. Separate table of trade with Finland; NOT included in the general import table IV total. No saltpetre row in table IV this year."
+  }
+ ],
+ "exports": [],
+ "totals": [
+  {
+   "list": "imports",
+   "type": "Sulphur",
+   "quantity": "6124 pud 32 funt",
+   "value_rubles": 17763,
+   "source": "p.33 И того (European) and p.34 Всего вообще"
+  },
+  {
+   "list": "imports",
+   "type": "Saltpetre (Finland table)",
+   "quantity": "3050 pud 13 funt",
+   "value_rubles": 28590,
+   "source": "p.55 XI.A (single row)"
+  }
+ ],
+ "check": "Frontier rows match printed totals: sulphur 3819 + 2305-32 = 6124 pud 32 funt; 12247 + 5516 = 17763 rub (= Всего вообще p.34, no Asian sulphur imports). Finland saltpetre is a single row with no article total.",
+ "year_notes": [
+  "1824 section of the multi-year volume (pp.8-100 of the PDF). Same layout as 1822-23: no tables by country; general import (IV, pp.31-36) and export (III, pp.23-28) tables by frontier, partner 'Not specified'. Ruble type not stated on the tables; entered as assignat, following 1822.",
+  "No arms rows in the export table III (European or Asian): no saltpetre, sulphur or shot exports this year. No firearms, edged weapons, gunpowder or cannon in III, IV, the transit table IX (p.49), the Kingdom of Poland tables X.A/B (pp.51-52) or Finland export table XI.B (p.56).",
+  "Saltpetre imported from Finland (XI.A) recorded as its own row with partner 'Grand Duchy of Finland'; it is outside the general import total.",
+  "Sections V and VI (by customs house, pp.38-45) repeat the main articles and were not added, to avoid double counting."
+ ]
+}
