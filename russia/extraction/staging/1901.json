@@ -1,0 +1,21 @@
+{
+ "year": 1901,
+ "task": "D",
+ "files": [
+  "1900-1902_Svedeniia_hvd.32044099720229.pdf"
+ ],
+ "processed_at": "2026-12-21 06:07 UTC",
+ "partial": false,
+ "resume": "",
+ "imports": [],
+ "exports": [],
+ "totals": [],
+ "check": "No full-year 1901 figures exist in the source set, so no rows were entered and there is nothing to check row by row. Verified: the 1900-1902 bulletin file holds the issues 1 Jan-1 Mar 1900 (p.10), Dec./full year 1900 (p.96), 1 Jan-1 Sep 1901 (p.200), 1 Jan-1 Nov 1901 (p.288), Mar 1902 (p.376, compares with Q1 1901 only) and May 1902 (p.454). There is no December or full-year 1901 issue. The latest 1901 issue (Jan-Oct, European frontier incl. Black Sea Caucasus frontier and Finland trade) compared with MSU yearly_trade_1901 (full year, whole Empire): imports 91,1 sulphur crude 1,042 t.pud/993 t.rub vs MSU 1,084,534 pud/1,032,590 rub; 91,2 69/70 vs 77,284/76,212; 103,1 Chile saltpetre 922/1,198 vs 988,786/1,274,196; 103,2 saltpetre ordinary 6/13 vs 173,859/45,099; 159а 0.2/15 vs 144/15,412; 159б 6.0/893 vs 7,712/1,154,638; 159в 2.2/135 vs 2,705/165,501; 164в(б) 3/14 vs 4,361/18,803; exports 231а 0.7/7 vs 878/8,017; 231б 0.0/0 vs 3/317. The ten-month European-frontier figures run at roughly 75-95% of the MSU full-year totals, except ordinary saltpetre (6 t.pud vs 173,859 pud), which must have come mostly in Nov-Dec or over the Asian frontier.",
+ "year_notes": [
+  "No arms entries recorded for 1901: the annual Obzor vneshnei torgovli za 1901 god is not in the project folder (the work list says it is only on Hinson's PC), and the monthly bulletin file 1900-1902_Svedeniia has no December or full-year 1901 issue; its last 1901 issue covers 1 Jan-1 Nov 1901 (European frontier only). Per the work list, only full-year figures are entered, so ten-month figures were not entered as rows.",
+  "Partial-year data a historian can use (1900-1902_Svedeniia, 1 Jan-1 Nov 1901, European frontier incl. Black Sea Caucasus frontier and Finland trade, thousand pud / thousand credit rubles, no country split): IMPORTS (Табл. VI) p.320: sulphur crude 91,1 1,042 / 993 (of which Black Sea Caucasus frontier 267 / 255); sulphur refined and flowers 91,2 69 / 70; p.321: Chile saltpetre 103,1 922 / 1,198; ordinary saltpetre 103,2 6 / 13; p.326: edged weapons 159а 0.2 / 15; hand firearms 159б 6.0 / 893; firearm accessories 159в 2.2 / 135; lead bullets and shot 164б 3 / 14. EXPORTS (Табл. III) p.299: firearms and accessories 231а 0.7 / 7; edged weapons 231б 0.0 / 0.",
+  "Same bulletin, p.302 (Табл. III Приложение): Russian goods shipped to Russia's own Pacific ports (not foreign trade), 1 Jan-1 Nov 1901: arms of all kinds (firearms and accessories, 231а) 36 t.pud / 602 t.rub (1900: 177 / 5,738). Not entered.",
+  "Full-year national totals exist in MSU yearly_trade_1901.xls (from Obzor za 1901 god, Табл. VII imports / Табл. IV exports, no country split): imports sulphur crude 1,084,534 pud / 1,032,590 rub; sulphur refined 77,284 / 76,212; Chile saltpetre 988,786 / 1,274,196; ordinary saltpetre 173,859 / 45,099; edged weapons 144 / 15,412; hand firearms 7,712 / 1,154,638; firearm accessories 2,705 / 165,501; lead bullets and shot 4,361 / 18,803; exports firearms 878 / 8,017; edged weapons 3 / 317. Per the rules these are a cross-check only and were not entered as rows.",
+  "To fill 1901 properly: upload the 1901 Obzor from Hinson's PC to russia/raw/, delete staging/1901.json, and the next task D run will redo the year with country rows."
+ ]
+}
