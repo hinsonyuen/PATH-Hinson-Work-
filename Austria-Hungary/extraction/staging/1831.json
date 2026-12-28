@@ -1,0 +1,70 @@
+{
+ "year": 1831,
+ "task": "A",
+ "files": [
+  "AH_1831-1840_Ausweise_ONB.pdf"
+ ],
+ "processed_at": "2026-12-28 18:49 UTC",
+ "partial": false,
+ "resume": "",
+ "imports": [
+  {
+   "type": "Sulphur (Schwefel)",
+   "type_original": "Schwefel",
+   "tariff_number": null,
+   "category": "Raw material",
+   "raw_material": true,
+   "partner": null,
+   "region": "Austrian provinces in the customs union (im Zollverbande)",
+   "quantity": 3996,
+   "unit": "Ztr.",
+   "value": 12520,
+   "currency": "fl CM",
+   "entry": "Special trade",
+   "source": "AH_1831-1840_Ausweise_ONB.pdf p.15 (printed p. 11), Menge und Werth der Hauptgegenstände der Einfuhr in Oesterreich im Jahre 1831 und im Jahre 1840",
+   "note": "Foreign trade total; no country split is given. Value is not at 1831 market prices: the volume values every year 1831-1840 at one fixed set of prices determined for 1840 (printed pp. 18-19)."
+  },
+  {
+   "type": "Sulphur (Schwefel)",
+   "type_original": "Schwefel",
+   "tariff_number": null,
+   "category": "Raw material",
+   "raw_material": true,
+   "partner": "Hungary and Transylvania",
+   "region": "Intermediate trade between Hungary/Transylvania and the other Austrian provinces",
+   "quantity": 2616,
+   "unit": "Ztr.",
+   "value": 7848,
+   "currency": "fl CM",
+   "entry": "Special trade",
+   "source": "AH_1831-1840_Ausweise_ONB.pdf p.20 (printed p. 16), Menge und Werth der Hauptgegenstände der Einfuhr aus Ungarn und Siebenbürgen in die anderen österreichischen Provinzen",
+   "note": "Internal trade of the monarchy across the Hungarian customs line, not foreign trade: do not add to the foreign import total. Value is not at 1831 market prices: the volume values every year 1831-1840 at one fixed set of prices determined for 1840 (printed pp. 18-19)."
+  }
+ ],
+ "exports": [
+  {
+   "type": "Sulphur (Schwefel)",
+   "type_original": "Schwefel",
+   "tariff_number": null,
+   "category": "Raw material",
+   "raw_material": true,
+   "partner": null,
+   "region": "Austrian provinces in the customs union (im Zollverbande)",
+   "quantity": 2945,
+   "unit": "Ztr.",
+   "value": 8835,
+   "currency": "fl CM",
+   "entry": "Special trade",
+   "source": "AH_1831-1840_Ausweise_ONB.pdf p.18 (printed p. 14), Menge und Werth der Hauptgegenstände der Ausfuhr von Oesterreich im Jahre 1831 und im Jahre 1840",
+   "note": "Foreign trade total; no country split is given. Value is not at 1831 market prices: the volume values every year 1831-1840 at one fixed set of prices determined for 1840 (printed pp. 18-19)."
+  }
+ ],
+ "totals": [],
+ "check": "No partner rows or article totals are printed, so no sum check was possible. Implied prices are consistent: exports and Hungarian trade exactly 3.00 fl CM per Ztr., imports 3.13 fl CM per Ztr. (1840 columns: 3.11, 3.00 and 3.10).",
+ "year_notes": [
+  "Source is a 24-page summary (Triest, 1844), not a full annual volume. Its article lists cover only 'Hauptgegenstände' (main articles) and only 1831 and 1840. Sulphur is the only article in scope that is named. Weapons, gunpowder, ammunition and saltpetre are not named; that means not reported separately, not zero trade.",
+  "Broader headings that may include arms goods or materials were left out because the arms share cannot be separated: Salze und Säuren (imports, 91,973 fl CM; may include saltpetre), Eisen- und Stahlwaaren (imports 39,098, exports 2,278,808 fl CM), Blei und Bleiwaaren (exports, 9,501 Ztr., 104,424 fl CM; may include shot).",
+  "Sulphur does not appear in the list of main articles sent from the other provinces to Hungary and Transylvania. For Dalmatia the volume gives only totals and broad classes, with no article list.",
+  "Value is not at 1831 market prices: the volume values every year 1831-1840 at one fixed set of prices determined for 1840 (printed pp. 18-19)."
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "year": 1833,
+ "task": "A",
+ "files": [
+  "AH_1831-1840_Ausweise_ONB.pdf"
+ ],
+ "processed_at": "2026-12-28 18:55 UTC",
+ "partial": false,
+ "resume": "",
+ "imports": [],
+ "exports": [],
+ "totals": [],
+ "check": "Not applicable.",
+ "year_notes": [
+  "No arms data in the source set for this year: the only volume (24-page summary for 1831-1840, Triest 1844) gives article lists for 1831 and 1840 only (found by the 1831 run). Missing data is not zero trade."
+ ]
+}

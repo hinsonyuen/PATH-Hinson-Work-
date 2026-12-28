@@ -51,8 +51,8 @@ Tools already on the PC (in `$HOME/mnt/Documents/AHExtraction/`):
    `python3 /mnt/project-files/austria-hungary/extraction/build_workbooks.py` (rebuilds BOTH workbooks from all staging
    files; never edit the .xlsx by hand).
 6. Append one line to `extraction/progress.log`: UTC time, task letter, year, rows imports/exports, check result, doubts.
-7. Push: `bash /mnt/project-files/austria-hungary/extraction/sync_repo.sh "Austria-Hungary: <YEAR>, <n> import rows, <m> export rows"`.
-   If it prints PUSH FAILED, note it in progress.log and carry on (the next run retries).
+7. Do NOT push to GitHub yourself. The project folder is the master copy; one hourly sync job copies it to the
+   shared branch `claude/project-thread-3rqqmu` of the repo. Your run is finished once steps 5 and 6 are done.
 
 A run has roughly 45 minutes. If a year is too big to finish, save what you have with `"partial": true` and a
 `resume` note saying which pages/articles are left, keep the lock, and finish it on your next run.
