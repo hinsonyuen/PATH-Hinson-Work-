@@ -17,3 +17,10 @@ Data entry for the Path project, a dashboard of the arms trade between countries
 - `sources/`: lists of Chinese customs sources and scans.
 
 The raw OCR text of the Gazette (Gale) and the scanned PDFs are not included.
+
+## Austria-Hungary/ (in progress, updated automatically)
+- `workbooks/Austria-Hungary_Arms_Imports_1831-1913.xlsx`, `Austria-Hungary_Arms_Exports_1831-1913.xlsx`: one sheet per year. Columns: Type, Type (as printed), Category, Raw material, Imported from / Exported to, Quantity, Unit, Value (as printed), Currency (as printed), Value (Gulden ö.W.), Value (Kronen), Trade regime, Other information. Extracted from the Austrian foreign-trade statistics (Ausweise über den Handel, 1831-1880; Österreichische Statistik, 1882-1890; Statistik des auswärtigen Handels, 1891-1913). The Coverage sheet shows which years are processed, pending or missing.
+- `extraction/EXTRACTION_RULES.md`: what is recorded and how. `extraction/staging/<YEAR>.json`: extracted rows per year; `build_workbooks.py` rebuilds both workbooks from them. `extraction/progress.log`: one line per processed year.
+- `sources/download_manifest.md`: the source volumes (ÖNB, HathiTrust, Google Books) and their file names.
+
+The scanned PDFs (about 20 GB) are not included.
