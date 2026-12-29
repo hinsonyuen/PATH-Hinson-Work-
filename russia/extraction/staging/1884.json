@@ -1,0 +1,19 @@
+{
+ "year": 1884,
+ "task": "B",
+ "files": [
+  "1884-1890_Svedeniia_hvd.32044099720328.pdf"
+ ],
+ "processed_at": "2026-12-21 20:37 UTC",
+ "partial": false,
+ "resume": "",
+ "imports": [],
+ "exports": [],
+ "totals": [],
+ "check": "No full-year 1884 figures for arms, sulphur or saltpetre exist in the source set, so there is nothing to check. The bulletin file holds only the issues for Jan 1884 (pp.8-47) and Jan-Feb 1884 (pp.50-87), then Jan (pp.92-123) and Jan-Feb 1885 (pp.128-161), whose 1884 columns cover the same months only. The 1884 issues list selected goods and print no arms, sulphur or saltpetre line (import list read on images pp.15-17 and 57; keyword search of the OCR for the rest). The 1883-1890 retrospective appendix (pp.495-572) gives full-year 1884 only for groups of goods. OCR search of the 1885, 1890-1893 Obzor volumes and the 1891-1896 bulletin found no 1884 arms, sulphur or saltpetre series. No MSU check (pre-1896).",
+ "year_notes": [
+  "No arms entries recorded for 1884: the annual Obzor for 1884 is not in russia/raw/, and the monthly bulletin has no December or full-year 1884 issue. This is a gap in the sources, not evidence of zero trade.",
+  "Group totals for full-year 1884, European frontier, thousand credit rubles (1884-1890_Svedeniia, not entered as rows because arms cannot be separated): 'other metal goods' (прочихъ издѣлій изъ металловъ) 2,686, the residual of the metal-goods group, arts. 159-178, within which arms (art. 171) fall (p.540, Табл. XXXV); the whole chemicals and drugs group (arts. 12, 13, 103-151), within which sulphur and saltpetre fall, 65,923 (p.538, Табл. XXXIII).",
+  "Possible full-year source to look for: Obzor vneshnei torgovli Rossii za 1884 god (advertised in the bulletin at 4 rubles), not in russia/raw/."
+ ]
+}

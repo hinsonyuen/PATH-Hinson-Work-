@@ -1,0 +1,68 @@
+{
+ "year": 1866,
+ "task": "B",
+ "files": [
+  "1866-pt2_Obzor_uc1.c2630404.pdf"
+ ],
+ "processed_at": "2026-12-21 10:36 UTC",
+ "partial": false,
+ "resume": "",
+ "imports": [
+  {
+   "type": "Sulphur, all kinds and flowers of sulphur, also sulphur-impregnated paper",
+   "type_original": "Сѣры всякой и сѣрнаго цвѣта, также бумаги, напитанной сѣрою",
+   "tariff_article": "51",
+   "category": "Raw material",
+   "raw_material": true,
+   "partner": null,
+   "frontier": "Transcaucasia (Asian)",
+   "quantity": null,
+   "unit": null,
+   "ruble": "not stated",
+   "entry": "Trade",
+   "source": "1866-pt2_Obzor_uc1.c2630404.pdf p.57-58, Табл. № 6, Выпускъ изъ таможень всѣхъ вообще иностранныхъ товаровъ по Азіятской границѣ за 1866 г., Раздѣлъ первый (безпошлинные по Европ. тарифу 1865 г.)",
+   "value_rubles": 78,
+   "note": "Duty-free line; value only, no quantity printed. Astrakhan, Orenburg/Siberian lines and Kiakhta columns '—'. Ruble type not stated in the volume."
+  },
+  {
+   "type": "Sulphur, all kinds and flowers of sulphur, also sulphur-impregnated paper",
+   "type_original": "Сѣры всякой и сѣрнаго цвѣта, также бумаги, напитанной сѣрою — Тожъ, съ 5% пошлиною",
+   "tariff_article": "51",
+   "category": "Raw material",
+   "raw_material": true,
+   "partner": null,
+   "frontier": "Transcaucasia (Asian)",
+   "quantity": null,
+   "unit": null,
+   "ruble": "not stated",
+   "entry": "Trade",
+   "source": "1866-pt2_Obzor_uc1.c2630404.pdf p.57-58, Табл. № 6, Выпускъ изъ таможень всѣхъ вообще иностранныхъ товаровъ по Азіятской границѣ за 1866 г., Раздѣлъ первый (безпошлинные по Европ. тарифу 1865 г.)",
+   "value_rubles": 411,
+   "note": "Line 'Тожъ, съ 5% пошлиною' (same goods liable to the 5% surcharge; duty 20 rub 55 kop). Value only. Add to the duty-free line for the year total (489 rub). Ruble type not stated."
+  }
+ ],
+ "exports": [],
+ "totals": [
+  {
+   "list": "imports",
+   "type": "Sulphur (art. 51), duty-free line",
+   "quantity": null,
+   "value_rubles": 78,
+   "source": "p.58 Табл. 6, ВСЕГО column"
+  },
+  {
+   "list": "imports",
+   "type": "Sulphur (art. 51), with 5% duty",
+   "quantity": null,
+   "value_rubles": 411,
+   "source": "p.58 Табл. 6, ВСЕГО column"
+  }
+ ],
+ "check": "Transcaucasia rows equal the printed ВСЕГО (78 and 411 rub); all other Asian-frontier columns blank. No country table lists sulphur (Табл. 9 covers main goods only).",
+ "year_notes": [
+  "Only Part II (Asian frontier trade) of the 1866 volume is in the source set; European-frontier trade, where nearly all Russian arms, saltpetre and sulphur trade passed, is missing, so 1866 figures are NOT national totals.",
+  "Imports checked in Табл. 6 (all goods, by customs district, pp.52-99, tariff of 1865): only sulphur art.51 appears. No saltpetre, gunpowder, firearms or edged-weapon lines; knife goods art.213 (ножевого товара) not recorded.",
+  "Exports checked in Табл. 2 (all goods, pp.24-39): no arms, ammunition, sulphur or saltpetre lines; 'Гильзъ' (art.94) is cigarette tubes with no figures; 'Прочихъ москотильныхъ товаровъ' (other drysaltery, 3,684 rub Transcaucasia) not recorded.",
+  "Ruble type not stated in the volume; left as printed."
+ ]
+}

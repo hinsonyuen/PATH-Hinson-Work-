@@ -1,0 +1,117 @@
+{
+ "year": 1836,
+ "task": "A",
+ "files": [
+  "1836-39_Obzor_uc1.c2630397.pdf"
+ ],
+ "processed_at": "2026-12-21 12:22 UTC",
+ "partial": false,
+ "resume": "",
+ "imports": [
+  {
+   "type": "Sulphur",
+   "type_original": "Сѣры",
+   "tariff_article": null,
+   "category": "Raw material",
+   "raw_material": true,
+   "partner": null,
+   "frontier": "Baltic Sea",
+   "quantity": 86219,
+   "unit": "pud",
+   "value_rubles": 346227,
+   "ruble": "assignat",
+   "entry": "Trade",
+   "source": "1836-39_Obzor_uc1.c2630397.pdf p.41 (printed p.22) and p.42 (printed p.23), IV. Общій видъ привозной торговли за 1836 годъ, по Европейской торговлѣ",
+   "note": ""
+  },
+  {
+   "type": "Sulphur",
+   "type_original": "Сѣры",
+   "tariff_article": null,
+   "category": "Raw material",
+   "raw_material": true,
+   "partner": null,
+   "frontier": "Western land frontier (European)",
+   "quantity": 175,
+   "unit": "pud",
+   "value_rubles": 1001,
+   "ruble": "assignat",
+   "entry": "Trade",
+   "source": "1836-39_Obzor_uc1.c2630397.pdf p.41 (printed p.22) and p.42 (printed p.23), IV. Общій видъ привозной торговли за 1836 годъ, по Европейской торговлѣ",
+   "note": ""
+  },
+  {
+   "type": "Sulphur",
+   "type_original": "Сѣры",
+   "tariff_article": null,
+   "category": "Raw material",
+   "raw_material": true,
+   "partner": null,
+   "frontier": "Black Sea and Sea of Azov",
+   "quantity": 7808,
+   "unit": "pud",
+   "value_rubles": 37553,
+   "ruble": "assignat",
+   "entry": "Trade",
+   "source": "1836-39_Obzor_uc1.c2630397.pdf p.41 (printed p.22) and p.42 (printed p.23), IV. Общій видъ привозной торговли за 1836 годъ, по Европейской торговлѣ",
+   "note": ""
+  },
+  {
+   "type": "Sulphur",
+   "type_original": "Сѣры",
+   "tariff_article": null,
+   "category": "Raw material",
+   "raw_material": true,
+   "partner": null,
+   "frontier": "Georgia and Transcaucasian provinces (Asian)",
+   "quantity": 439,
+   "unit": "pud",
+   "value_rubles": 2701,
+   "ruble": "assignat",
+   "entry": "Trade",
+   "source": "1836-39_Obzor_uc1.c2630397.pdf p.41 (printed p.22) and p.42 (printed p.23), IV. Общій видъ привозной торговли за 1836 годъ, по Азіятской торговлѣ",
+   "note": ""
+  },
+  {
+   "type": "Saltpetre",
+   "type_original": "Селитры",
+   "tariff_article": null,
+   "category": "Raw material",
+   "raw_material": true,
+   "partner": "Grand Duchy of Finland",
+   "frontier": null,
+   "quantity": null,
+   "unit": null,
+   "value_rubles": 1000,
+   "ruble": "assignat",
+   "entry": "Trade",
+   "source": "1836-39_Obzor_uc1.c2630397.pdf p.85 (printed p.66), XVI. Вѣдомость о товарахъ, привезенныхъ изъ Финляндіи [1836]",
+   "note": "Value only, no quantity printed. Separate table of trade with Finland; NOT included in the general import table IV total."
+  }
+ ],
+ "exports": [],
+ "totals": [
+  {
+   "list": "imports",
+   "type": "Sulphur",
+   "quantity": 94641,
+   "value_rubles": 387482,
+   "source": "p.41 European И того 94202 pud/384781 rub + p.42 Asian И того 439/2701 = p.42 Всего вообще"
+  },
+  {
+   "list": "imports",
+   "type": "Saltpetre (Finland table)",
+   "quantity": null,
+   "value_rubles": 1000,
+   "source": "p.85 XVI (single row, value only)"
+  }
+ ],
+ "check": "Frontier rows match printed totals: sulphur European 86219 + 175 + 7808 = 94202 pud (И того), 346227 + 1001 + 37553 = 384781 rub; plus Asian (Georgia) 439 pud/2701 rub = Всего вообще 94641 pud/387482 rub. Finland saltpetre single row; group subtotal 372839 + 14100 + 1000 + 98163 + 20000 + 44852 = 550954 matches printed И того.",
+ "year_notes": [
+  "1836 section of the multi-year volume 1836-39 (pp.10-~149 of the PDF; 1837 starts p.150). Title 'Государственная внѣшняя торговля 1836 года въ разныхъ ея видахъ'. Same layout as 1822-29: general export (III, pp.28-36) and import (IV, pp.38-45) tables by frontier, partner 'Not specified'.",
+  "Ruble: the general balance (I, pp.20-22) states 'Рубли на ассигнаціи', so values are assignat rubles.",
+  "Sulphur imports rose to 94,641 pud from 70,521 in 1829 (1830-35 volumes not in the source set). First Asian-frontier sulphur in range A: 439 pud via Georgia/Transcaucasia.",
+  "No arms rows in the export table III: no sulphur, saltpetre, shot, powder or arms exports. No firearms, edged weapons, gunpowder or cannon in III, IV, the customs-house tables V/VI (pp.46-52), the by-nation tables VII-X (pp.54-68, main goods only), confiscated goods XIII (p.76, by group only), transit XIV (p.78), Kingdom of Poland XV (pp.80-82) or Finland export table (p.86).",
+  "Saltpetre imported from Finland (XVI, p.85) recorded as its own row with partner 'Grand Duchy of Finland', value only (1,000 rub); it is outside the general import total. find_hits also flagged p.123 'САБЛИЦА' = OCR of 'ТАБЛИЦА' (price table), not sabres."
+ ]
+}

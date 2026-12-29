@@ -1,0 +1,210 @@
+{
+ "year": 1855,
+ "task": "B",
+ "files": [
+  "1855-57_Obzor_uc1.c2630402.pdf"
+ ],
+ "processed_at": "2026-12-21 05:36 UTC",
+ "partial": false,
+ "resume": "",
+ "imports": [
+  {
+   "type": "Saltpetre, unrefined",
+   "type_original": "Селитры неочищенной",
+   "tariff_article": "180",
+   "category": "Raw material",
+   "raw_material": true,
+   "partner": null,
+   "frontier": "Baltic Sea",
+   "quantity": 40,
+   "unit": "pud",
+   "value_rubles": 75,
+   "ruble": "silver",
+   "entry": "Trade",
+   "source": "1855-57_Obzor_uc1.c2630402.pdf p.75-76, V. Общій видъ привозной европейской торговли за 1855 годъ",
+   "note": "Printed 40 pud 30 funt; funt digit could be read 30 or 39, the total 99 pud 7 funt requires 30. Funt not converted."
+  },
+  {
+   "type": "Saltpetre, unrefined",
+   "type_original": "Селитры неочищенной",
+   "tariff_article": "180",
+   "category": "Raw material",
+   "raw_material": true,
+   "partner": null,
+   "frontier": "Western land frontier (European)",
+   "quantity": 58,
+   "unit": "pud",
+   "value_rubles": 83,
+   "ruble": "silver",
+   "entry": "Trade",
+   "source": "1855-57_Obzor_uc1.c2630402.pdf p.75-76, V. Общій видъ привозной европейской торговли за 1855 годъ",
+   "note": "Printed 58 pud 17 funt; funt not converted."
+  },
+  {
+   "type": "Sulphur, unrefined",
+   "type_original": "Сѣры неочищенной",
+   "tariff_article": "185",
+   "category": "Raw material",
+   "raw_material": true,
+   "partner": null,
+   "frontier": "Western land frontier (European)",
+   "quantity": 47540,
+   "unit": "pud",
+   "value_rubles": 93461,
+   "ruble": "silver",
+   "entry": "Trade",
+   "source": "1855-57_Obzor_uc1.c2630402.pdf p.75-76, V. Общій видъ привозной европейской торговли за 1855 годъ",
+   "note": "Printed 47540 pud 11 funt; funt not converted. Only frontier with a figure this year."
+  },
+  {
+   "type": "Sulphur, refined and flowers of sulphur",
+   "type_original": "Сѣры литрованной и сѣрнаго цвѣта",
+   "tariff_article": "186",
+   "category": "Raw material",
+   "raw_material": true,
+   "partner": null,
+   "frontier": "Western land frontier (European)",
+   "quantity": 110978,
+   "unit": "pud",
+   "value_rubles": 257844,
+   "ruble": "silver",
+   "entry": "Trade",
+   "source": "1855-57_Obzor_uc1.c2630402.pdf p.75-76, V. Общій видъ привозной европейской торговли за 1855 годъ",
+   "note": "Printed 110978 pud 6 funt; funt not converted. Only frontier with a figure; very large rise over 1854 (1465 pud), plausibly overland substitution during the Crimean War sea blockade."
+  },
+  {
+   "type": "Sodium nitrate (Chile saltpetre)",
+   "type_original": "Натра селитрокислаго",
+   "tariff_article": "192",
+   "category": "Raw material",
+   "raw_material": true,
+   "partner": null,
+   "frontier": "Black Sea and Sea of Azov",
+   "quantity": 68,
+   "unit": "pud",
+   "value_rubles": 150,
+   "ruble": "silver",
+   "entry": "Trade",
+   "source": "1855-57_Obzor_uc1.c2630402.pdf p.75-76, V. Общій видъ привозной европейской торговли за 1855 годъ",
+   "note": "Odessa port column. Printed 68 pud 38 funt; funt not converted."
+  },
+  {
+   "type": "Sodium nitrate (Chile saltpetre)",
+   "type_original": "Натра селитрокислаго",
+   "tariff_article": "192",
+   "category": "Raw material",
+   "raw_material": true,
+   "partner": null,
+   "frontier": "Western land frontier (European)",
+   "quantity": 81459,
+   "unit": "pud",
+   "value_rubles": 236385,
+   "ruble": "silver",
+   "entry": "Trade",
+   "source": "1855-57_Obzor_uc1.c2630402.pdf p.75-76, V. Общій видъ привозной европейской торговли за 1855 годъ",
+   "note": "Printed 81459 pud 14 funt; funt not converted."
+  },
+  {
+   "type": "Firearms and accessories",
+   "type_original": "Огнестрѣльнаго оружія и принадлежностей къ оному",
+   "tariff_article": "346",
+   "category": "Small arms",
+   "raw_material": false,
+   "partner": null,
+   "frontier": "Western land frontier (European)",
+   "quantity": 307,
+   "unit": "pud",
+   "value_rubles": 28827,
+   "ruble": "silver",
+   "entry": "Trade",
+   "source": "1855-57_Obzor_uc1.c2630402.pdf p.89-90, V. Общій видъ привозной европейской торговли за 1855 годъ",
+   "note": "Printed 307 pud 21 funt; funt not converted. Only frontier with a figure."
+  },
+  {
+   "type": "Sulphur, unrefined (Asian tariff, 5% duty)",
+   "type_original": "Сѣры неочищенной, съ пошлиною 5%",
+   "tariff_article": null,
+   "category": "Raw material",
+   "raw_material": true,
+   "partner": null,
+   "frontier": "Transcaucasia (Asian)",
+   "quantity": null,
+   "unit": null,
+   "value_rubles": 539,
+   "ruble": "silver",
+   "entry": "Trade",
+   "source": "1855-57_Obzor_uc1.c2630402.pdf p.113-114, VI. Общій видъ привозной азіятской торговли за 1855 годъ",
+   "note": "Value only; no quantity printed."
+  }
+ ],
+ "exports": [
+  {
+   "type": "Firearms and other military stores",
+   "type_original": "Огнестрѣльнаго оружія и другихъ воинскихъ принадлежностей",
+   "tariff_article": null,
+   "category": "Small arms",
+   "raw_material": false,
+   "partner": null,
+   "frontier": "Western land frontier (European)",
+   "quantity": null,
+   "unit": null,
+   "value_rubles": 150,
+   "ruble": "silver",
+   "entry": "Trade",
+   "source": "1855-57_Obzor_uc1.c2630402.pdf p.39-40, III. Общій видъ отвозной европейской торговли за 1855 годъ",
+   "note": "Value only; article also covers other military stores. Only frontier with a figure."
+  }
+ ],
+ "totals": [
+  {
+   "list": "imports",
+   "type": "Saltpetre, unrefined",
+   "quantity": "99 pud 7 funt",
+   "value_rubles": 158,
+   "source": "p.76 Итого"
+  },
+  {
+   "list": "imports",
+   "type": "Sulphur, unrefined",
+   "quantity": "47540 pud 11 funt",
+   "value_rubles": 93461,
+   "source": "p.76 Итого (European); plus Asian 539 rub p.114 Итого"
+  },
+  {
+   "list": "imports",
+   "type": "Sulphur, refined and flowers of sulphur",
+   "quantity": "110978 pud 6 funt",
+   "value_rubles": 257844,
+   "source": "p.76 Итого"
+  },
+  {
+   "list": "imports",
+   "type": "Sodium nitrate (Chile saltpetre)",
+   "quantity": "81528 pud 12 funt",
+   "value_rubles": 236535,
+   "source": "p.76 Итого"
+  },
+  {
+   "list": "imports",
+   "type": "Firearms and accessories",
+   "quantity": "307 pud 21 funt",
+   "value_rubles": 28827,
+   "source": "p.90 Итого"
+  },
+  {
+   "list": "exports",
+   "type": "Firearms and other military stores",
+   "quantity": null,
+   "value_rubles": 150,
+   "source": "p.40 Итого"
+  }
+ ],
+ "check": "Frontier rows match printed totals for every article: saltpetre 40-30 + 58-17 = 99-7 pud, 75+83 = 158 rub; sodium nitrate 68-38 + 81459-14 = 81528-12 pud, 150+236385 = 236535 rub; sulphur unrefined, sulphur refined, firearms import and firearms export each have a single frontier equal to the total; Asian sulphur 539 rub = Итого. Second copies (1854-57 Obzor, 1855 Obzor coo) not consulted: all pages readable.",
+ "year_notes": [
+  "1855 section of the 1855-57 Obzor volume (pp. 20-279). Values in silver rubles ('Рубли на серебро'). As in 1854, there are no by-country tables for these articles, so all figures come from the general tables by frontier (III export; V, VI import), partner 'Not specified'.",
+  "Quantities printed as pud and funt (1 pud = 40 funt); only the pud figure is entered, funt in the note.",
+  "Crimean War year: almost all imports came over the western land frontier (Prussia/Austria); Baltic and Black Sea entries are negligible. Refined sulphur imports jumped to 110,978 pud (1,465 pud in 1854) and firearms imports to 307 pud / 28,827 rub.",
+  "Not recorded: import art. 188 'Кали-борусикумъ, хромокислаго и хлорокислаго' (prussiate, chromate and chlorate of potash grouped; western frontier 490 pud 8 funt, 5,277 rub) because chlorate is not separable; Asian export line 'Прочихъ москотильныхъ товаровъ ... сѣры ...' (sulphur grouped with other drysaltery, 470 rub).",
+  "Article 341 (sword, sabre and dagger blades, imported in 1854) is not printed in the 1855 import table. No gunpowder, cannon, ammunition or shot appear as separate articles."
+ ]
+}

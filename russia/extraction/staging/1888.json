@@ -1,0 +1,18 @@
+{
+ "year": 1888,
+ "task": "C",
+ "files": [
+  "1884-1890_Svedeniia_hvd.32044099720328.pdf"
+ ],
+ "processed_at": "2026-12-21 07:58 UTC",
+ "partial": false,
+ "resume": "",
+ "imports": [],
+ "exports": [],
+ "totals": [],
+ "check": "No full-year 1888 figures exist in the source set, so there is nothing to check. Checked the bulletin's issue headings pp.330-579: after the 1 Jan-1 Jul 1887 issue the file jumps to issues for 1 Jan-1 Mar and 1 Jan-1 Apr 1889 and 1 Jan-1 Mar 1890 (pp.358-494); their 1888 columns are the same months of 1888 only. The 1883-1890 appendix (pp.495-579) has no arms, sulphur or saltpetre lines. The 1890 Obzor mentions 1888 only in shipping tables (pp.364-365, 452-455), not in any arms article. No MSU check (pre-1896).",
+ "year_notes": [
+  "No arms entries recorded for 1888: no annual Obzor for 1888 is in russia/raw/, and the monthly bulletin 1884-1890_Svedeniia holds no 1888 issue at all. The Jan-Mar and Jan-Apr 1889 issues print same-period 1888 comparison columns, but per the work list only full-year cumulative figures are taken.",
+  "Possible full-year source to look for: Obzor vneshnei torgovli Rossii za 1888 god (not in russia/raw/)."
+ ]
+}
