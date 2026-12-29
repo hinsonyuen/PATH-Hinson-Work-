@@ -1,641 +1,657 @@
 [
- {
-  "task": "A",
-  "year": 1831,
-  "files": [
-   "AH_1831-1840_Ausweise_ONB.pdf"
-  ],
-  "note": "summary volume 1831-1840; take only this year's figures (may give totals only)"
- },
- {
-  "task": "A",
-  "year": 1832,
-  "files": [
-   "AH_1831-1840_Ausweise_ONB.pdf"
-  ],
-  "note": "summary volume 1831-1840 has article lists for 1831 and 1840 only: no arms data for this year"
- },
- {
-  "task": "A",
-  "year": 1833,
-  "files": [
-   "AH_1831-1840_Ausweise_ONB.pdf"
-  ],
-  "note": "summary volume 1831-1840 has article lists for 1831 and 1840 only: no arms data for this year"
- },
- {
-  "task": "A",
-  "year": 1834,
-  "files": [
-   "AH_1831-1840_Ausweise_ONB.pdf"
-  ],
-  "note": "summary volume 1831-1840 has article lists for 1831 and 1840 only: no arms data for this year"
- },
- {
-  "task": "A",
-  "year": 1835,
-  "files": [
-   "AH_1831-1840_Ausweise_ONB.pdf"
-  ],
-  "note": "summary volume 1831-1840 has article lists for 1831 and 1840 only: no arms data for this year"
- },
- {
-  "task": "A",
-  "year": 1836,
-  "files": [
-   "AH_1831-1840_Ausweise_ONB.pdf"
-  ],
-  "note": "summary volume 1831-1840 has article lists for 1831 and 1840 only: no arms data for this year"
- },
- {
-  "task": "A",
-  "year": 1837,
-  "files": [
-   "AH_1831-1840_Ausweise_ONB.pdf"
-  ],
-  "note": "summary volume 1831-1840 has article lists for 1831 and 1840 only: no arms data for this year"
- },
- {
-  "task": "A",
-  "year": 1838,
-  "files": [
-   "AH_1831-1840_Ausweise_ONB.pdf"
-  ],
-  "note": "summary volume 1831-1840 has article lists for 1831 and 1840 only: no arms data for this year"
- },
- {
-  "task": "A",
-  "year": 1839,
-  "files": [
-   "AH_1831-1840_Ausweise_ONB.pdf"
-  ],
-  "note": "summary volume 1831-1840 has article lists for 1831 and 1840 only: no arms data for this year"
- },
- {
-  "task": "A",
-  "year": 1840,
-  "files": [
-   "AH_1840_pt1_Ausweise_ONB.pdf",
-   "AH_1840_pt2_Ausweise_ONB.pdf"
-  ],
-  "note": "first annual volume, in two parts"
- },
- {
-  "task": "A",
-  "year": 1841,
-  "files": [
-   "AH_1841_Ausweise_ONB.pdf"
-  ],
-  "note": ""
- },
- {
-  "task": "A",
-  "year": 1842,
-  "files": [
-   "AH_1842_Ausweise_ONB.pdf"
-  ],
-  "note": ""
- },
- {
-  "task": "A",
-  "year": 1843,
-  "files": [
-   "AH_1843_Ausweise_ONB.pdf"
-  ],
-  "note": ""
- },
- {
-  "task": "A",
-  "year": 1844,
-  "files": [
-   "AH_1844_Ausweise_ONB.pdf"
-  ],
-  "note": ""
- },
- {
-  "task": "A",
-  "year": 1845,
-  "files": [
-   "AH_1845_Ausweise_ONB.pdf"
-  ],
-  "note": ""
- },
- {
-  "task": "A",
-  "year": 1846,
-  "files": [
-   "AH_1846_Ausweise_ONB.pdf"
-  ],
-  "note": ""
- },
- {
-  "task": "A",
-  "year": 1847,
-  "files": [
-   "AH_1847_Ausweise_ONB.pdf"
-  ],
-  "note": ""
- },
- {
-  "task": "A",
-  "year": 1848,
-  "files": [
-   "AH_1848_Ausweise_ONB.pdf"
-  ],
-  "note": ""
- },
- {
-  "task": "A",
-  "year": 1849,
-  "files": [
-   "AH_1849_Ausweise_ONB.pdf"
-  ],
-  "note": ""
- },
- {
-  "task": "A",
-  "year": 1850,
-  "files": [
-   "AH_1850_pt1_Ausweise_ONB.pdf",
-   "AH_1850_pt2_Ausweise_ONB.pdf"
-  ],
-  "note": "volume in two parts"
- },
- {
-  "task": "A",
-  "year": 1851,
-  "files": [
-   "AH_1851_Ausweise_ONB.pdf"
-  ],
-  "note": ""
- },
- {
-  "task": "A",
-  "year": 1852,
-  "files": [
-   "AH_1852_Ausweise_ONB.pdf"
-  ],
-  "note": ""
- },
- {
-  "task": "B",
-  "year": 1853,
-  "files": [
-   "AH_1853_Ausweise_ONB.pdf"
-  ],
-  "note": ""
- },
- {
-  "task": "B",
-  "year": 1854,
-  "files": [
-   "AH_1854_Ausweise_ONB.pdf"
-  ],
-  "note": ""
- },
- {
-  "task": "B",
-  "year": 1855,
-  "files": [
-   "AH_1855_Ausweise_ONB.pdf"
-  ],
-  "note": ""
- },
- {
-  "task": "B",
-  "year": 1856,
-  "files": [
-   "AH_1856_Ausweise_ONB.pdf"
-  ],
-  "note": ""
- },
- {
-  "task": "B",
-  "year": 1857,
-  "files": [
-   "AH_1857_Ausweise_ONB.pdf"
-  ],
-  "note": ""
- },
- {
-  "task": "B",
-  "year": 1858,
-  "files": [
-   "AH_1858_Ausweise_ONB.pdf"
-  ],
-  "note": ""
- },
- {
-  "task": "B",
-  "year": 1859,
-  "files": [
-   "AH_1859_Ausweise_ONB.pdf"
-  ],
-  "note": ""
- },
- {
-  "task": "B",
-  "year": 1860,
-  "files": [
-   "AH_1860_pt1_Ausweise_ONB.pdf",
-   "AH_1860_pt2_Ausweise_ONB.pdf"
-  ],
-  "note": "volume in two parts"
- },
- {
-  "task": "B",
-  "year": 1861,
-  "files": [
-   "AH_1861_Ausweise_ONB.pdf"
-  ],
-  "note": ""
- },
- {
-  "task": "B",
-  "year": 1862,
-  "files": [
-   "AH_1862_Ausweise_ONB.pdf"
-  ],
-  "note": ""
- },
- {
-  "task": "B",
-  "year": 1863,
-  "files": [
-   "AH_1863_Ausweise_ONB.pdf"
-  ],
-  "note": ""
- },
- {
-  "task": "B",
-  "year": 1864,
-  "files": [
-   "AH_1864_Ausweise_ONB.pdf"
-  ],
-  "note": ""
- },
- {
-  "task": "B",
-  "year": 1865,
-  "files": [
-   "AH_1865_Ausweise_ONB.pdf"
-  ],
-  "note": ""
- },
- {
-  "task": "B",
-  "year": 1866,
-  "files": [
-   "AH_1866_Ausweise_ONB.pdf"
-  ],
-  "note": ""
- },
- {
-  "task": "B",
-  "year": 1867,
-  "files": [
-   "AH_1867_Ausweise_ONB.pdf"
-  ],
-  "note": ""
- },
- {
-  "task": "B",
-  "year": 1868,
-  "files": [
-   "AH_1868_Ausweise_ONB.pdf"
-  ],
-  "note": ""
- },
- {
-  "task": "B",
-  "year": 1869,
-  "files": [
-   "AH_1869_Ausweise_ONB.pdf"
-  ],
-  "note": ""
- },
- {
-  "task": "B",
-  "year": 1870,
-  "files": [
-   "AH_1870_Ausweise_ONB.pdf"
-  ],
-  "note": ""
- },
- {
-  "task": "B",
-  "year": 1871,
-  "files": [
-   "AH_1871_Ausweise_ONB.pdf"
-  ],
-  "note": ""
- },
- {
-  "task": "B",
-  "year": 1872,
-  "files": [
-   "AH_1872_Ausweise_ONB.pdf"
-  ],
-  "note": ""
- },
- {
-  "task": "B",
-  "year": 1873,
-  "files": [
-   "AH_1873_Ausweise_ONB.pdf"
-  ],
-  "note": ""
- },
- {
-  "task": "B",
-  "year": 1874,
-  "files": [
-   "AH_1874_Ausweise_ONB.pdf"
-  ],
-  "note": ""
- },
- {
-  "task": "B",
-  "year": 1875,
-  "files": [
-   "AH_1875_Ausweise_ONB.pdf"
-  ],
-  "note": ""
- },
- {
-  "task": "B",
-  "year": 1876,
-  "files": [
-   "AH_1876_Ausweise_ONB.pdf"
-  ],
-  "note": ""
- },
- {
-  "task": "B",
-  "year": 1877,
-  "files": [
-   "AH_1877_Ausweise_ONB.pdf"
-  ],
-  "note": ""
- },
- {
-  "task": "B",
-  "year": 1879,
-  "files": [
-   "AH_Jg40-41_Ausweise_GB-rqRoD2Q8UeMC.pdf.pdf"
-  ],
-  "note": "Google Books copy, 140 pages: probably only part of the year's volume"
- },
- {
-  "task": "B",
-  "year": 1880,
-  "files": [
-   "AH_Jg41-42_Ausweise_GB-AVc7N8FfKuEC.pdf.pdf"
-  ],
-  "note": "Google Books copy, 104 pages: probably only part of the year's volume"
- },
- {
-  "task": "C",
-  "year": 1882,
-  "files": [
-   "AH_1882_OeStat-Bd04_HT-rul39030038454734.pdf"
-  ],
-  "note": "Österreichische Statistik volume (Hauptergebnisse / Waarenverkehr)"
- },
- {
-  "task": "C",
-  "year": 1883,
-  "files": [
-   "AH_1883_OeStat-Bd07_HT-rul39030038454932.pdf"
-  ],
-  "note": "Österreichische Statistik volume (Hauptergebnisse / Waarenverkehr)"
- },
- {
-  "task": "C",
-  "year": 1884,
-  "files": [
-   "AH_1884_OeStat-Bd10_HT-rul39030038454957.pdf"
-  ],
-  "note": "Österreichische Statistik volume (Hauptergebnisse / Waarenverkehr)"
- },
- {
-  "task": "C",
-  "year": 1885,
-  "files": [
-   "AH_1885_OeStat-Bd14_HT-rul39030038455004.pdf"
-  ],
-  "note": "Österreichische Statistik volume (Hauptergebnisse / Waarenverkehr)"
- },
- {
-  "task": "C",
-  "year": 1886,
-  "files": [
-   "AH_1886_OeStat-Bd17_HT-rul39030038454973_full.pdf"
-  ],
-  "note": "Österreichische Statistik volume (Hauptergebnisse / Waarenverkehr)"
- },
- {
-  "task": "C",
-  "year": 1887,
-  "files": [
-   "AH_1887_OeStat-Bd20_HT-rul39030038455053.pdf"
-  ],
-  "note": "Österreichische Statistik volume (Hauptergebnisse / Waarenverkehr)"
- },
- {
-  "task": "C",
-  "year": 1888,
-  "files": [
-   "AH_1888_OeStat-Bd23_HT-rul39030038455079.pdf"
-  ],
-  "note": "Österreichische Statistik volume (Hauptergebnisse / Waarenverkehr)"
- },
- {
-  "task": "C",
-  "year": 1889,
-  "files": [
-   "AH_1889_OeStat-Bd26_HT-rul39030038455103.pdf"
-  ],
-  "note": "Österreichische Statistik volume (Hauptergebnisse / Waarenverkehr)"
- },
- {
-  "task": "C",
-  "year": 1890,
-  "files": [
-   "AH_1890_OeStat-Bd29_HT-rul39030038455129.pdf"
-  ],
-  "note": "Österreichische Statistik volume (Hauptergebnisse / Waarenverkehr)"
- },
- {
-  "task": "C",
-  "year": 1891,
-  "files": [
-   "AH_1891_StatAuswHandel_HT-uc1b2880850.pdf"
-  ],
-  "note": ""
- },
- {
-  "task": "C",
-  "year": 1893,
-  "files": [
-   "AH_1893_StatAuswHandel_HT-uc1b2880852.pdf"
-  ],
-  "note": ""
- },
- {
-  "task": "C",
-  "year": 1894,
-  "files": [
-   "AH_1894_StatAuswHandel_HT-uc1b2880853.pdf"
-  ],
-  "note": ""
- },
- {
-  "task": "C",
-  "year": 1895,
-  "files": [
-   "AH_1895_StatAuswHandel_HT-uc1b2880854 (1).pdf"
-  ],
-  "note": ""
- },
- {
-  "task": "C",
-  "year": 1897,
-  "files": [
-   "AH_1897_StatAuswHandel_HT-uc1b2880856.pdf"
-  ],
-  "note": ""
- },
- {
-  "task": "C",
-  "year": 1898,
-  "files": [
-   "AH_1898_StatAuswHandel_HT-uc1b2880857_full.pdf"
-  ],
-  "note": ""
- },
- {
-  "task": "C",
-  "year": 1899,
-  "files": [
-   "AH_1899_StatAuswHandel_HT-uc1b2880858_full.pdf"
-  ],
-  "note": ""
- },
- {
-  "task": "D",
-  "year": 1900,
-  "files": [
-   "AH_1900_v1_StatAuswHandel_HT-chi096631289_full.pdf",
-   "AH_1900_v2_StatAuswHandel_HT-chi096631297_full.pdf",
-   "AH_1900_v3_StatAuswHandel_HT-chi096631302_full.pdf"
-  ],
-  "note": ""
- },
- {
-  "task": "D",
-  "year": 1901,
-  "files": [
-   "AH_1901_v1pt2_StatAuswHandel_HT-chi096631310_full.pdf"
-  ],
-  "note": "only volume 1 part 2 is in the source set"
- },
- {
-  "task": "D",
-  "year": 1902,
-  "files": [
-   "AH_1902_StatAuswHandel_HT-uc1b2880861_full.pdf"
-  ],
-  "note": ""
- },
- {
-  "task": "D",
-  "year": 1903,
-  "files": [
-   "AH_1903_v1pt2_StatAuswHandel_HT-chi096631336_full.pdf"
-  ],
-  "note": "only volume 1 part 2 is in the source set"
- },
- {
-  "task": "D",
-  "year": 1905,
-  "files": [
-   "AH_1905_v1_StatAuswHandel_HT-uc1b2880864_full.pdf",
-   "AH_1905_v2-3_StatAuswHandel_HT-uc1b2880865_full.pdf"
-  ],
-  "note": ""
- },
- {
-  "task": "D",
-  "year": 1906,
-  "files": [
-   "AH_1906_StatAuswHandel_HT-uc1b2880866_full.pdf"
-  ],
-  "note": ""
- },
- {
-  "task": "D",
-  "year": 1907,
-  "files": [
-   "AH_1907_StatAuswHandel_HT-uc1b2880867_full.pdf"
-  ],
-  "note": ""
- },
- {
-  "task": "D",
-  "year": 1908,
-  "files": [
-   "AH_1908_v1-2_StatAuswHandel_HT-uc1b2880868_full.pdf",
-   "AH_1908_v3_StatAuswHandel_HT-chi096631409_full.pdf"
-  ],
-  "note": ""
- },
- {
-  "task": "D",
-  "year": 1909,
-  "files": [
-   "AH_1909_v1-2_StatAuswHandel_HT-uc1b2880870_full.pdf",
-   "AH_1909_v3-4_StatAuswHandel_HT-uc1b2880871_full.pdf"
-  ],
-  "note": ""
- },
- {
-  "task": "D",
-  "year": 1910,
-  "files": [
-   "AH_1910_v1-2_StatAuswHandel_HT-uc1b2880872_full.pdf",
-   "AH_1910_v3_StatAuswHandel_HT-uc1b2880873.pdf",
-   "AH_1910_v4_StatAuswHandel_HT-uc1b2880874_full.pdf"
-  ],
-  "note": ""
- },
- {
-  "task": "D",
-  "year": 1911,
-  "files": [
-   "AH_1911_v1_StatAuswHandel_HT-chi096631506_full.pdf",
-   "AH_1911_v2_StatAuswHandel_HT-chi096631514_full.pdf",
-   "AH_1911_v3_StatAuswHandel_HT-chi096631522_full.pdf",
-   "AH_1911_v4_StatAuswHandel_HT-chi096631530_full.pdf"
-  ],
-  "note": ""
- },
- {
-  "task": "D",
-  "year": 1912,
-  "files": [
-   "AH_1912_v1-2_StatAuswHandel_HT-uc1b2880879_full.pdf",
-   "AH_1912_v3-4_StatAuswHandel_HT-uc1b2880878_full.pdf"
-  ],
-  "note": ""
- },
- {
-  "task": "D",
-  "year": 1913,
-  "files": [
-   "AH_1913_v1-2_StatAuswHandel_HT-uc1b2880880_full.pdf",
-   "AH_1913_v3-4_StatAuswHandel_HT-uc1b2880881_full.pdf"
-  ],
-  "note": ""
- }
+{
+"task": "A",
+"year": 1831,
+"files": [
+"AH_1831-1840_Ausweise_ONB.pdf"
+],
+"note": "summary volume 1831-1840; take only this year's figures (may give totals only)"
+},
+{
+"task": "A",
+"year": 1832,
+"files": [
+"AH_1831-1840_Ausweise_ONB.pdf"
+],
+"note": "summary volume 1831-1840 has article lists for 1831 and 1840 only: no arms data for this year"
+},
+{
+"task": "A",
+"year": 1833,
+"files": [
+"AH_1831-1840_Ausweise_ONB.pdf"
+],
+"note": "summary volume 1831-1840 has article lists for 1831 and 1840 only: no arms data for this year"
+},
+{
+"task": "A",
+"year": 1834,
+"files": [
+"AH_1831-1840_Ausweise_ONB.pdf"
+],
+"note": "summary volume 1831-1840 has article lists for 1831 and 1840 only: no arms data for this year"
+},
+{
+"task": "A",
+"year": 1835,
+"files": [
+"AH_1831-1840_Ausweise_ONB.pdf"
+],
+"note": "summary volume 1831-1840 has article lists for 1831 and 1840 only: no arms data for this year"
+},
+{
+"task": "A",
+"year": 1836,
+"files": [
+"AH_1831-1840_Ausweise_ONB.pdf"
+],
+"note": "summary volume 1831-1840 has article lists for 1831 and 1840 only: no arms data for this year"
+},
+{
+"task": "A",
+"year": 1837,
+"files": [
+"AH_1831-1840_Ausweise_ONB.pdf"
+],
+"note": "summary volume 1831-1840 has article lists for 1831 and 1840 only: no arms data for this year"
+},
+{
+"task": "A",
+"year": 1838,
+"files": [
+"AH_1831-1840_Ausweise_ONB.pdf"
+],
+"note": "summary volume 1831-1840 has article lists for 1831 and 1840 only: no arms data for this year"
+},
+{
+"task": "A",
+"year": 1839,
+"files": [
+"AH_1831-1840_Ausweise_ONB.pdf"
+],
+"note": "summary volume 1831-1840 has article lists for 1831 and 1840 only: no arms data for this year"
+},
+{
+"task": "A",
+"year": 1840,
+"files": [
+"AH_1840_pt1_Ausweise_ONB.pdf",
+"AH_1840_pt2_Ausweise_ONB.pdf"
+],
+"note": "first annual volume, in two parts"
+},
+{
+"task": "A",
+"year": 1841,
+"files": [
+"AH_1841_Ausweise_ONB.pdf"
+],
+"note": ""
+},
+{
+"task": "A",
+"year": 1842,
+"files": [
+"AH_1842_Ausweise_ONB.pdf"
+],
+"note": ""
+},
+{
+"task": "A",
+"year": 1843,
+"files": [
+"AH_1843_Ausweise_ONB.pdf"
+],
+"note": ""
+},
+{
+"task": "A",
+"year": 1844,
+"files": [
+"AH_1844_Ausweise_ONB.pdf"
+],
+"note": ""
+},
+{
+"task": "A",
+"year": 1845,
+"files": [
+"AH_1845_Ausweise_ONB.pdf"
+],
+"note": ""
+},
+{
+"task": "A",
+"year": 1846,
+"files": [
+"AH_1846_Ausweise_ONB.pdf"
+],
+"note": ""
+},
+{
+"task": "A",
+"year": 1847,
+"files": [
+"AH_1847_Ausweise_ONB.pdf"
+],
+"note": ""
+},
+{
+"task": "A",
+"year": 1848,
+"files": [
+"AH_1848_Ausweise_ONB.pdf"
+],
+"note": ""
+},
+{
+"task": "A",
+"year": 1849,
+"files": [
+"AH_1849_Ausweise_ONB.pdf"
+],
+"note": ""
+},
+{
+"task": "A",
+"year": 1850,
+"files": [
+"AH_1850_pt1_Ausweise_ONB.pdf",
+"AH_1850_pt2_Ausweise_ONB.pdf"
+],
+"note": "volume in two parts"
+},
+{
+"task": "A",
+"year": 1851,
+"files": [
+"AH_1851_Ausweise_ONB.pdf"
+],
+"note": ""
+},
+{
+"task": "A",
+"year": 1852,
+"files": [
+"AH_1852_Ausweise_ONB.pdf"
+],
+"note": ""
+},
+{
+"task": "B",
+"year": 1853,
+"files": [
+"AH_1853_Ausweise_ONB.pdf"
+],
+"note": ""
+},
+{
+"task": "B",
+"year": 1854,
+"files": [
+"AH_1854_Ausweise_ONB.pdf"
+],
+"note": ""
+},
+{
+"task": "B",
+"year": 1855,
+"files": [
+"AH_1855_Ausweise_ONB.pdf"
+],
+"note": ""
+},
+{
+"task": "B",
+"year": 1856,
+"files": [
+"AH_1856_Ausweise_ONB.pdf"
+],
+"note": ""
+},
+{
+"task": "B",
+"year": 1857,
+"files": [
+"AH_1857_Ausweise_ONB.pdf"
+],
+"note": ""
+},
+{
+"task": "B",
+"year": 1858,
+"files": [
+"AH_1858_Ausweise_ONB.pdf"
+],
+"note": ""
+},
+{
+"task": "B",
+"year": 1859,
+"files": [
+"AH_1859_Ausweise_ONB.pdf"
+],
+"note": ""
+},
+{
+"task": "B",
+"year": 1860,
+"files": [
+"AH_1860_pt1_Ausweise_ONB.pdf",
+"AH_1860_pt2_Ausweise_ONB.pdf"
+],
+"note": "volume in two parts"
+},
+{
+"task": "B",
+"year": 1861,
+"files": [
+"AH_1861_Ausweise_ONB.pdf"
+],
+"note": ""
+},
+{
+"task": "B",
+"year": 1862,
+"files": [
+"AH_1862_Ausweise_ONB.pdf"
+],
+"note": ""
+},
+{
+"task": "B",
+"year": 1863,
+"files": [
+"AH_1863_Ausweise_ONB.pdf"
+],
+"note": ""
+},
+{
+"task": "B",
+"year": 1864,
+"files": [
+"AH_1864_Ausweise_ONB.pdf"
+],
+"note": ""
+},
+{
+"task": "B",
+"year": 1865,
+"files": [
+"AH_1865_Ausweise_ONB.pdf"
+],
+"note": ""
+},
+{
+"task": "B",
+"year": 1866,
+"files": [
+"AH_1866_Ausweise_ONB.pdf"
+],
+"note": ""
+},
+{
+"task": "B",
+"year": 1867,
+"files": [
+"AH_1867_Ausweise_ONB.pdf"
+],
+"note": ""
+},
+{
+"task": "B",
+"year": 1868,
+"files": [
+"AH_1868_Ausweise_ONB.pdf"
+],
+"note": ""
+},
+{
+"task": "B",
+"year": 1869,
+"files": [
+"AH_1869_Ausweise_ONB.pdf"
+],
+"note": ""
+},
+{
+"task": "B",
+"year": 1870,
+"files": [
+"AH_1870_Ausweise_ONB.pdf"
+],
+"note": ""
+},
+{
+"task": "B",
+"year": 1871,
+"files": [
+"AH_1871_Ausweise_ONB.pdf"
+],
+"note": ""
+},
+{
+"task": "B",
+"year": 1872,
+"files": [
+"AH_1872_Ausweise_ONB.pdf"
+],
+"note": ""
+},
+{
+"task": "B",
+"year": 1873,
+"files": [
+"AH_1873_Ausweise_ONB.pdf"
+],
+"note": ""
+},
+{
+"task": "B",
+"year": 1874,
+"files": [
+"AH_1874_Ausweise_ONB.pdf"
+],
+"note": ""
+},
+{
+"task": "B",
+"year": 1875,
+"files": [
+"AH_1875_Ausweise_ONB.pdf"
+],
+"note": ""
+},
+{
+"task": "B",
+"year": 1876,
+"files": [
+"AH_1876_Ausweise_ONB.pdf"
+],
+"note": ""
+},
+{
+"task": "B",
+"year": 1877,
+"files": [
+"AH_1877_Ausweise_ONB.pdf"
+],
+"note": ""
+},
+{
+"task": "B",
+"year": 1879,
+"files": [
+"AH_Jg40-41_Ausweise_GB-rqRoD2Q8UeMC.pdf.pdf"
+],
+"note": "Google Books copy, 140 pages: probably only part of the year's volume"
+},
+{
+"task": "B",
+"year": 1880,
+"files": [
+"AH_Jg41-42_Ausweise_GB-AVc7N8FfKuEC.pdf.pdf"
+],
+"note": "Google Books copy, 104 pages: probably only part of the year's volume"
+},
+{
+"task": "C",
+"year": 1882,
+"files": [
+"AH_1882_OeStat-Bd04_HT-rul39030038454734.pdf"
+],
+"note": "\u00d6sterreichische Statistik volume (Hauptergebnisse / Waarenverkehr)"
+},
+{
+"task": "C",
+"year": 1883,
+"files": [
+"AH_1883_OeStat-Bd07_HT-rul39030038454932.pdf"
+],
+"note": "\u00d6sterreichische Statistik volume (Hauptergebnisse / Waarenverkehr)"
+},
+{
+"task": "C",
+"year": 1884,
+"files": [
+"AH_1884_OeStat-Bd10_HT-rul39030038454957.pdf"
+],
+"note": "\u00d6sterreichische Statistik volume (Hauptergebnisse / Waarenverkehr)"
+},
+{
+"task": "C",
+"year": 1885,
+"files": [
+"AH_1885_OeStat-Bd14_HT-rul39030038455004.pdf"
+],
+"note": "\u00d6sterreichische Statistik volume (Hauptergebnisse / Waarenverkehr)"
+},
+{
+"task": "C",
+"year": 1886,
+"files": [
+"AH_1886_OeStat-Bd17_HT-rul39030038454973_full.pdf"
+],
+"note": "\u00d6sterreichische Statistik volume (Hauptergebnisse / Waarenverkehr)"
+},
+{
+"task": "C",
+"year": 1887,
+"files": [
+"AH_1887_OeStat-Bd20_HT-rul39030038455053.pdf"
+],
+"note": "\u00d6sterreichische Statistik volume (Hauptergebnisse / Waarenverkehr)"
+},
+{
+"task": "C",
+"year": 1888,
+"files": [
+"AH_1888_OeStat-Bd23_HT-rul39030038455079.pdf"
+],
+"note": "\u00d6sterreichische Statistik volume (Hauptergebnisse / Waarenverkehr)"
+},
+{
+"task": "C",
+"year": 1889,
+"files": [
+"AH_1889_OeStat-Bd26_HT-rul39030038455103.pdf"
+],
+"note": "\u00d6sterreichische Statistik volume (Hauptergebnisse / Waarenverkehr)"
+},
+{
+"task": "C",
+"year": 1890,
+"files": [
+"AH_1890_OeStat-Bd29_HT-rul39030038455129.pdf"
+],
+"note": "\u00d6sterreichische Statistik volume (Hauptergebnisse / Waarenverkehr)"
+},
+{
+"task": "C",
+"year": 1891,
+"files": [
+"AH_1891_StatAuswHandel_HT-uc1b2880850.pdf"
+],
+"note": ""
+},
+{
+"task": "C",
+"year": 1892,
+"files": [
+"AH_1897_StatAuswHandel_HT-uc1b2880856.pdf"
+],
+"note": "no 1892 volume in the source set; filled from the 1892 column of the 1897 volume"
+},
+{
+"task": "C",
+"year": 1893,
+"files": [
+"AH_1893_StatAuswHandel_HT-uc1b2880852.pdf"
+],
+"note": ""
+},
+{
+"task": "C",
+"year": 1894,
+"files": [
+"AH_1894_StatAuswHandel_HT-uc1b2880853.pdf"
+],
+"note": ""
+},
+{
+"task": "C",
+"year": 1895,
+"files": [
+"AH_1895_StatAuswHandel_HT-uc1b2880854 (1).pdf"
+],
+"note": ""
+},
+{
+"task": "C",
+"year": 1896,
+"files": [
+"AH_1897_StatAuswHandel_HT-uc1b2880856.pdf"
+],
+"note": "no 1896 volume in the source set; filled from the 1896 column of the 1897 volume"
+},
+{
+"task": "C",
+"year": 1897,
+"files": [
+"AH_1897_StatAuswHandel_HT-uc1b2880856.pdf"
+],
+"note": ""
+},
+{
+"task": "C",
+"year": 1898,
+"files": [
+"AH_1898_StatAuswHandel_HT-uc1b2880857_full.pdf"
+],
+"note": ""
+},
+{
+"task": "C",
+"year": 1899,
+"files": [
+"AH_1899_StatAuswHandel_HT-uc1b2880858_full.pdf"
+],
+"note": ""
+},
+{
+"task": "D",
+"year": 1900,
+"files": [
+"AH_1900_v1_StatAuswHandel_HT-chi096631289_full.pdf",
+"AH_1900_v2_StatAuswHandel_HT-chi096631297_full.pdf",
+"AH_1900_v3_StatAuswHandel_HT-chi096631302_full.pdf"
+],
+"note": ""
+},
+{
+"task": "D",
+"year": 1901,
+"files": [
+"AH_1901_v1pt2_StatAuswHandel_HT-chi096631310_full.pdf"
+],
+"note": "only volume 1 part 2 is in the source set"
+},
+{
+"task": "D",
+"year": 1902,
+"files": [
+"AH_1902_StatAuswHandel_HT-uc1b2880861_full.pdf"
+],
+"note": ""
+},
+{
+"task": "D",
+"year": 1903,
+"files": [
+"AH_1903_v1pt2_StatAuswHandel_HT-chi096631336_full.pdf"
+],
+"note": "only volume 1 part 2 is in the source set"
+},
+{
+"task": "D",
+"year": 1905,
+"files": [
+"AH_1905_v1_StatAuswHandel_HT-uc1b2880864_full.pdf",
+"AH_1905_v2-3_StatAuswHandel_HT-uc1b2880865_full.pdf"
+],
+"note": ""
+},
+{
+"task": "D",
+"year": 1906,
+"files": [
+"AH_1906_StatAuswHandel_HT-uc1b2880866_full.pdf"
+],
+"note": ""
+},
+{
+"task": "D",
+"year": 1907,
+"files": [
+"AH_1907_StatAuswHandel_HT-uc1b2880867_full.pdf"
+],
+"note": ""
+},
+{
+"task": "D",
+"year": 1908,
+"files": [
+"AH_1908_v1-2_StatAuswHandel_HT-uc1b2880868_full.pdf",
+"AH_1908_v3_StatAuswHandel_HT-chi096631409_full.pdf"
+],
+"note": ""
+},
+{
+"task": "D",
+"year": 1909,
+"files": [
+"AH_1909_v1-2_StatAuswHandel_HT-uc1b2880870_full.pdf",
+"AH_1909_v3-4_StatAuswHandel_HT-uc1b2880871_full.pdf"
+],
+"note": ""
+},
+{
+"task": "D",
+"year": 1910,
+"files": [
+"AH_1910_v1-2_StatAuswHandel_HT-uc1b2880872_full.pdf",
+"AH_1910_v3_StatAuswHandel_HT-uc1b2880873.pdf",
+"AH_1910_v4_StatAuswHandel_HT-uc1b2880874_full.pdf"
+],
+"note": ""
+},
+{
+"task": "D",
+"year": 1911,
+"files": [
+"AH_1911_v1_StatAuswHandel_HT-chi096631506_full.pdf",
+"AH_1911_v2_StatAuswHandel_HT-chi096631514_full.pdf",
+"AH_1911_v3_StatAuswHandel_HT-chi096631522_full.pdf",
+"AH_1911_v4_StatAuswHandel_HT-chi096631530_full.pdf"
+],
+"note": ""
+},
+{
+"task": "D",
+"year": 1912,
+"files": [
+"AH_1912_v1-2_StatAuswHandel_HT-uc1b2880879_full.pdf",
+"AH_1912_v3-4_StatAuswHandel_HT-uc1b2880878_full.pdf"
+],
+"note": ""
+},
+{
+"task": "D",
+"year": 1913,
+"files": [
+"AH_1913_v1-2_StatAuswHandel_HT-uc1b2880880_full.pdf",
+"AH_1913_v3-4_StatAuswHandel_HT-uc1b2880881_full.pdf"
+],
+"note": ""
+}
 ]

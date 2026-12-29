@@ -114,7 +114,7 @@ def build(kind, work, staged):
         ("All", "Imported from / Exported to = the country or frontier as printed; 'Not specified' where the volume gives only a total. Region holds the customs region when the table separates them (e.g. Austria proper vs Hungary before 1851, or Dalmatia)."),
         ("All", "Trade regime: Special trade (freier Verkehr / Spezialhandel) unless the row says Re-export, Transit, or Improvement trade (Vormerkverkehr)."),
         ("All", "Category: Raw material (sulphur, saltpetre, other explosive ingredients), Small arms, Large guns, Ammunition, Explosives, Edged weapons, Parts, Other military."),
-        ("All", "Years with no volume in the source set: 1878, 1881, 1892, 1896, 1904. 1901 and 1903 have only part of their volumes. Missing data is not zero trade."),
+        ("All", "Years with no volume in the source set: 1878, 1881, 1892, 1896, 1904. 1892 and 1896 are filled from the 1897 volume, which prints both years by country in rounded values. 1901 and 1903 have only part of their volumes. Missing data is not zero trade."),
     ]
     for r in general:
         ns.append(r)
