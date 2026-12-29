@@ -1,0 +1,45 @@
+{
+ "year": 1889,
+ "task": "C",
+ "files": [
+  "1884-1890_Svedeniia_hvd.32044099720328.pdf",
+  "1891-1896_Svedeniia_hvd.32044099720203.pdf"
+ ],
+ "processed_at": "2026-12-21 08:52 UTC",
+ "partial": false,
+ "resume": "",
+ "imports": [
+  {
+   "type": "Sulphur, crude (unrefined)",
+   "type_original": "Сѣра въ сыромъ видѣ, неочищ.",
+   "tariff_article": "91, 1",
+   "category": "Raw material",
+   "raw_material": true,
+   "partner": null,
+   "frontier": "European (incl. Caucasian Black Sea coast and trade with Finland)",
+   "quantity": 1166,
+   "unit": "thousand pud",
+   "value_rubles": 865000,
+   "ruble": "credit",
+   "entry": "Trade",
+   "source": "1891-1896_Svedeniia_hvd.32044099720203.pdf p.290, Табл. XXV (Dec. 1893 issue: главнѣйшіе привозные товары 1888-1893, по Европейской границѣ)",
+   "note": "Full-year figure from a retrospective comparison table in the 1893 bulletin, printed in thousands (1,166 thous. pud; 865 thous. credit rubles); value entered as 865000. No country split, Asian frontier not included."
+  }
+ ],
+ "exports": [],
+ "totals": [
+  {
+   "list": "imports",
+   "type": "Sulphur, crude (unrefined)",
+   "quantity": 1166,
+   "value_rubles": 865000,
+   "source": "1891-1896_Svedeniia p.290 Табл. XXV (single national line, thousands)"
+  }
+ ],
+ "check": "Single printed line, nothing to add up. Row sits in a consistent series (1888 1,363/1,086; 1890 1,133/1,004 thous.); 1890 can be checked against the 1890 Obzor in the next run. 1884-1890_Svedeniia: no full-year 1889 issue (only Jan-Mar and Jan-Apr 1889, pp.358-454); its 1883-1890 retrospective appendix (pp.495-572) has no arms/sulphur/saltpetre lines: firearms fall under 'прочих издѣлій изъ металловъ' (p.540, Табл. XXXV) and chemicals are grouped (p.538, Табл. XXXIII). No MSU check (pre-1896).",
+ "year_notes": [
+  "Only one arms-related line exists for full-year 1889 in the source set: crude sulphur imports by the European frontier, from the retrospective table XXV in the December 1893 bulletin (1891-1896_Svedeniia p.290), in thousand pud / thousand credit rubles. No annual Obzor for 1889 is in russia/raw/.",
+  "Firearms, gunpowder, saltpetre, refined sulphur and all exports for 1889 are not available as full-year figures in the source set (monthly bulletin has Jan-Apr 1889 only). Possible source: Obzor vneshnei torgovli Rossii za 1889 god or the December 1889 Svedeniia issue (not in russia/raw/).",
+  "The same table p.290 also gives crude sulphur for 1888 (1,363 thous. pud, 1,086 thous. rub); the 1888 staging file (empty) could be updated with it."
+ ]
+}

@@ -1,0 +1,100 @@
+{
+ "year": 1825,
+ "task": "A",
+ "files": [
+  "1824-1827_1829_GosVneshTorg_uc1.c2630395.pdf"
+ ],
+ "processed_at": "2026-12-21 07:22 UTC",
+ "partial": false,
+ "resume": "",
+ "imports": [
+  {
+   "type": "Sulphur",
+   "type_original": "Сѣры",
+   "tariff_article": null,
+   "category": "Raw material",
+   "raw_material": true,
+   "partner": null,
+   "frontier": "Baltic Sea",
+   "quantity": 34068,
+   "unit": "pud",
+   "value_rubles": 272544,
+   "ruble": "assignat",
+   "entry": "Trade",
+   "source": "1824-1827_1829_GosVneshTorg_uc1.c2630395.pdf p.131 (printed p.20), IV. Общій видъ привозной торговли за 1825 годъ, по Европейской торговлѣ",
+   "note": "Printed 34068 pud 1 funt; funt not converted."
+  },
+  {
+   "type": "Sulphur",
+   "type_original": "Сѣры",
+   "tariff_article": null,
+   "category": "Raw material",
+   "raw_material": true,
+   "partner": null,
+   "frontier": "Western land frontier (European)",
+   "quantity": 0,
+   "unit": "pud",
+   "value_rubles": 2,
+   "ruble": "assignat",
+   "entry": "Trade",
+   "source": "1824-1827_1829_GosVneshTorg_uc1.c2630395.pdf p.131 (printed p.20), IV. Общій видъ привозной торговли за 1825 годъ, по Европейской торговлѣ",
+   "note": "Printed only '13¾' in the funt column (no pud figure): 13¾ funt, 2 rubles. Quantity entered as 0 pud; funt in this note."
+  },
+  {
+   "type": "Sulphur",
+   "type_original": "Сѣры",
+   "tariff_article": null,
+   "category": "Raw material",
+   "raw_material": true,
+   "partner": null,
+   "frontier": "Black Sea and Sea of Azov",
+   "quantity": 425,
+   "unit": "pud",
+   "value_rubles": 1277,
+   "ruble": "assignat",
+   "entry": "Trade",
+   "source": "1824-1827_1829_GosVneshTorg_uc1.c2630395.pdf p.131 (printed p.20), IV. Общій видъ привозной торговли за 1825 годъ, по Европейской торговлѣ",
+   "note": "Printed 425 pud 32 funt; funt not converted."
+  },
+  {
+   "type": "Saltpetre",
+   "type_original": "Селитры",
+   "tariff_article": null,
+   "category": "Raw material",
+   "raw_material": true,
+   "partner": "Grand Duchy of Finland",
+   "frontier": null,
+   "quantity": 2516,
+   "unit": "pud",
+   "value_rubles": 13200,
+   "ruble": "assignat",
+   "entry": "Trade",
+   "source": "1824-1827_1829_GosVneshTorg_uc1.c2630395.pdf p.155 (printed p.38), XI.A Вѣдомость о привезенныхъ товарахъ изъ Финляндіи [1825]",
+   "note": "Printed 2516 pud 3 funt. Separate table of trade with Finland; NOT included in the general import table IV total. No saltpetre row in table IV this year. Value 13,200 confirmed by group subtotal 395,141."
+  }
+ ],
+ "exports": [],
+ "totals": [
+  {
+   "list": "imports",
+   "type": "Sulphur",
+   "quantity": "34494 pud 6¾ funt",
+   "value_rubles": 273823,
+   "source": "p.131 И того (European) and p.132 Всего вообще"
+  },
+  {
+   "list": "imports",
+   "type": "Saltpetre (Finland table)",
+   "quantity": "2516 pud 3 funt",
+   "value_rubles": 13200,
+   "source": "p.155 XI.A (single row)"
+  }
+ ],
+ "check": "Frontier rows match printed totals: sulphur 34068-1 + 0-13¾ + 425-32 = 34494 pud 6¾ funt; 272544 + 2 + 1277 = 273823 rub (= Всего вообще p.132, no Asian sulphur imports). Finland saltpetre is a single row; its group subtotal (395,141) confirms the value.",
+ "year_notes": [
+  "1825 section of the multi-year volume (pp.102-199 of the PDF). Same layout as 1822-24: no tables by country; general export (III, pp.118-126) and import (IV, pp.128-134) tables by frontier, partner 'Not specified'. Ruble type not stated; entered as assignat, following 1822.",
+  "No arms rows in the export table III (European or Asian): no saltpetre, sulphur or shot exports. No firearms, edged weapons, gunpowder or cannon in III, IV, the transit table IX (p.149), the Kingdom of Poland tables (pp.151-152) or the Finland export table XI.B (p.156).",
+  "Saltpetre imported from Finland (XI.A) recorded as its own row with partner 'Grand Duchy of Finland'; it is outside the general import total.",
+  "Customs-house tables V and VI (pp.136-143) repeat the main articles and were not added, to avoid double counting. Price tables (pp.178-190, incl. a 'пуль' hit on p.187) are prices, not trade."
+ ]
+}

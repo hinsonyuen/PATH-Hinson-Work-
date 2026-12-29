@@ -1,0 +1,233 @@
+{
+ "year": 1913,
+ "task": "D",
+ "files": [
+  "1910-1913_Svedeniia_hvd.32044099720245.pdf"
+ ],
+ "processed_at": "2026-12-21 18:30 UTC",
+ "partial": false,
+ "resume": "",
+ "imports": [
+  {
+   "type": "Sulphur, crude (lump)",
+   "type_original": "Сѣра неочищенная, комовая",
+   "tariff_article": "91, 1",
+   "category": "Raw material",
+   "raw_material": true,
+   "partner": "Not specified",
+   "frontier": "European (incl. Black Sea Caucasus frontier and Finland trade)",
+   "quantity": 1319,
+   "unit": "thousand pud",
+   "value_rubles": 1055000,
+   "ruble": "credit",
+   "entry": "Trade",
+   "source": "1910-1913_Svedeniia_hvd.32044099720245.pdf p.757 (printed p.28), Табл. VI Привозъ по Европейской границѣ, column 'Всего 1913 г.' (issue for December and full year 1913)",
+   "note": "Value printed in thousand rubles (1.055), entered x1000. Of which via Black Sea frontier of the Caucasus: 50 t.pud / 40 t.rub. 1912 column now 1.346 / 1.077 (revised; 1912 entry 1,348 / 1,076)."
+  },
+  {
+   "type": "Sulphur, refined, and flowers of sulphur",
+   "type_original": "Сѣра очищенная и сѣрный цвѣтъ",
+   "tariff_article": "91, 2",
+   "category": "Raw material",
+   "raw_material": true,
+   "partner": "Not specified",
+   "frontier": "European (incl. Black Sea Caucasus frontier and Finland trade)",
+   "quantity": 255,
+   "unit": "thousand pud",
+   "value_rubles": 268000,
+   "ruble": "credit",
+   "entry": "Trade",
+   "source": "1910-1913_Svedeniia_hvd.32044099720245.pdf p.757 (printed p.28), Табл. VI Привозъ по Европейской границѣ, column 'Всего 1913 г.' (issue for December and full year 1913)",
+   "note": "Value printed in thousand rubles (268), entered x1000. 1912 column 220 / 231."
+  },
+  {
+   "type": "Saltpetre, Chile (sodium nitrate)",
+   "type_original": "Селитра чилійская (азотнокислый натръ)",
+   "tariff_article": "103, 1",
+   "category": "Raw material",
+   "raw_material": true,
+   "partner": "Not specified",
+   "frontier": "European (incl. Black Sea Caucasus frontier and Finland trade)",
+   "quantity": 2647,
+   "unit": "thousand pud",
+   "value_rubles": 4889000,
+   "ruble": "credit",
+   "entry": "Trade",
+   "source": "1910-1913_Svedeniia_hvd.32044099720245.pdf p.758 (printed p.29), Табл. VI Привозъ по Европейской границѣ, column 'Всего 1913 г.' (issue for December and full year 1913)",
+   "note": "Value printed in thousand rubles (4.889), entered x1000. Figures on this page are printed one line below their labels (102,а to 104,1); row assigned by the 1912 column 3.151 / 5.288 (= final 1912) and by MSU 1913. Dec 1913 alone 116 t.pud / 198 t.rub."
+  },
+  {
+   "type": "Saltpetre, ordinary (potassium nitrate)",
+   "type_original": "Селитра обыкновенная (азотнокислое кали)",
+   "tariff_article": "103, 2",
+   "category": "Raw material",
+   "raw_material": true,
+   "partner": "Not specified",
+   "frontier": "European (incl. Black Sea Caucasus frontier and Finland trade)",
+   "quantity": 18,
+   "unit": "thousand pud",
+   "value_rubles": 48000,
+   "ruble": "credit",
+   "entry": "Trade",
+   "source": "1910-1913_Svedeniia_hvd.32044099720245.pdf p.758 (printed p.29), Табл. VI Привозъ по Европейской границѣ, column 'Всего 1913 г.' (issue for December and full year 1913)",
+   "note": "Value printed in thousand rubles (48), entered x1000. Figures printed one line below the label (on the line of 103,3); assignment confirmed by 1912 column 12 / 27 and MSU 1913 (17,998 pud / 48,830 rub)."
+  },
+  {
+   "type": "Chlorate of potash",
+   "type_original": "Бертолетова соль",
+   "tariff_article": "112, 1, ж",
+   "category": "Raw material",
+   "raw_material": true,
+   "partner": "Not specified",
+   "frontier": "European (incl. Black Sea Caucasus frontier and Finland trade)",
+   "quantity": 136,
+   "unit": "thousand pud",
+   "value_rubles": 735000,
+   "ruble": "credit",
+   "entry": "Trade",
+   "source": "1910-1913_Svedeniia_hvd.32044099720245.pdf p.758 (printed p.29), Табл. VI Привозъ по Европейской границѣ, column 'Всего 1913 г.' (issue for December and full year 1913)",
+   "note": "Value printed in thousand rubles (735), entered x1000. Of which in trade with Finland: 52 t.pud / 283 t.rub. Line aligned with its label (skew ends at the multi-line 112,1:а-е entry)."
+  },
+  {
+   "type": "Edged weapons (cold arms)",
+   "type_original": "Оружіе бѣлое, клинки сабельные и всякіе друг.",
+   "tariff_article": "159, а",
+   "category": "Edged weapons",
+   "raw_material": false,
+   "partner": "Not specified",
+   "frontier": "European (incl. Black Sea Caucasus frontier and Finland trade)",
+   "quantity": 1.1,
+   "unit": "thousand pud",
+   "value_rubles": 136000,
+   "ruble": "credit",
+   "entry": "Trade",
+   "source": "1910-1913_Svedeniia_hvd.32044099720245.pdf p.765 (printed p.36), Табл. VI Привозъ по Европейской границѣ, column 'Всего 1913 г.' (issue for December and full year 1913)",
+   "note": "Value printed in thousand rubles (136), entered x1000. Printed 1,1 thousand pud (1912 column 0,3 / 36). Sharp rise in value from 1912."
+  },
+  {
+   "type": "Firearms, hand (rifles, revolvers etc.)",
+   "type_original": "Огнестрѣльное оружіе ручное",
+   "tariff_article": "159, б",
+   "category": "Small arms",
+   "raw_material": false,
+   "partner": "Not specified",
+   "frontier": "European (incl. Black Sea Caucasus frontier and Finland trade)",
+   "quantity": 12,
+   "unit": "thousand pud",
+   "value_rubles": 1904000,
+   "ruble": "credit",
+   "entry": "Trade",
+   "source": "1910-1913_Svedeniia_hvd.32044099720245.pdf p.765 (printed p.36), Табл. VI Привозъ по Европейской границѣ, column 'Всего 1913 г.' (issue for December and full year 1913)",
+   "note": "Value printed in thousand rubles (1.904), entered x1000. Printed 12 thousand pud."
+  },
+  {
+   "type": "Parts and accessories of firearms",
+   "type_original": "Всякія принадлежн. къ огнестрѣльному оружію; гильзы, патроны, пистоны — снаряж. и не снаряж.",
+   "tariff_article": "159, в",
+   "category": "Parts",
+   "raw_material": false,
+   "partner": "Not specified",
+   "frontier": "European (incl. Black Sea Caucasus frontier and Finland trade)",
+   "quantity": 3.0,
+   "unit": "thousand pud",
+   "value_rubles": 311000,
+   "ruble": "credit",
+   "entry": "Trade",
+   "source": "1910-1913_Svedeniia_hvd.32044099720245.pdf p.765 (printed p.36), Табл. VI Привозъ по Европейской границѣ, column 'Всего 1913 г.' (issue for December and full year 1913)",
+   "note": "Value printed in thousand rubles (311), entered x1000. Printed 3,0 thousand pud. Includes cartridge cases, cartridges and percussion caps."
+  },
+  {
+   "type": "Lead bullets and shot",
+   "type_original": "Дробь",
+   "tariff_article": "164, в",
+   "category": "Ammunition",
+   "raw_material": false,
+   "partner": "Not specified",
+   "frontier": "European (incl. Black Sea Caucasus frontier and Finland trade)",
+   "quantity": 5.2,
+   "unit": "thousand pud",
+   "value_rubles": 20000,
+   "ruble": "credit",
+   "entry": "Trade",
+   "source": "1910-1913_Svedeniia_hvd.32044099720245.pdf p.766 (printed p.37), Табл. VI Привозъ по Европейской границѣ, column 'Всего 1913 г.' (issue for December and full year 1913)",
+   "note": "Value printed in thousand rubles (20), entered x1000. Printed 5,2 thousand pud (1912 column 3,7 / 14)."
+  }
+ ],
+ "exports": [],
+ "totals": [
+  {
+   "list": "imports",
+   "type": "Sulphur, crude (lump)",
+   "quantity": 1319,
+   "value_rubles": 1055000,
+   "source": "p.757 (printed p.28), Табл. VI Привозъ по Европейской границѣ"
+  },
+  {
+   "list": "imports",
+   "type": "Sulphur, refined, and flowers of sulphur",
+   "quantity": 255,
+   "value_rubles": 268000,
+   "source": "p.757 (printed p.28), Табл. VI Привозъ по Европейской границѣ"
+  },
+  {
+   "list": "imports",
+   "type": "Saltpetre, Chile (sodium nitrate)",
+   "quantity": 2647,
+   "value_rubles": 4889000,
+   "source": "p.758 (printed p.29), Табл. VI Привозъ по Европейской границѣ"
+  },
+  {
+   "list": "imports",
+   "type": "Saltpetre, ordinary (potassium nitrate)",
+   "quantity": 18,
+   "value_rubles": 48000,
+   "source": "p.758 (printed p.29), Табл. VI Привозъ по Европейской границѣ"
+  },
+  {
+   "list": "imports",
+   "type": "Chlorate of potash",
+   "quantity": 136,
+   "value_rubles": 735000,
+   "source": "p.758 (printed p.29), Табл. VI Привозъ по Европейской границѣ"
+  },
+  {
+   "list": "imports",
+   "type": "Edged weapons (cold arms)",
+   "quantity": 1.1,
+   "value_rubles": 136000,
+   "source": "p.765 (printed p.36), Табл. VI Привозъ по Европейской границѣ"
+  },
+  {
+   "list": "imports",
+   "type": "Firearms, hand (rifles, revolvers etc.)",
+   "quantity": 12,
+   "value_rubles": 1904000,
+   "source": "p.765 (printed p.36), Табл. VI Привозъ по Европейской границѣ"
+  },
+  {
+   "list": "imports",
+   "type": "Parts and accessories of firearms",
+   "quantity": 3.0,
+   "value_rubles": 311000,
+   "source": "p.765 (printed p.36), Табл. VI Привозъ по Европейской границѣ"
+  },
+  {
+   "list": "imports",
+   "type": "Lead bullets and shot",
+   "quantity": 5.2,
+   "value_rubles": 20000,
+   "source": "p.766 (printed p.37), Табл. VI Привозъ по Европейской границѣ"
+  }
+ ],
+ "check": "No country split in the source: each row is the printed national (European frontier) total, so rows = totals by construction. Cross-check with MSU yearly_trade_1913.xls (whole Empire, final): 91,1 1,319,264 pud / 1,055,413 rub vs 1,319 t.pud / 1,055 t.rub (match); 91,2 256,028 / 268,842 vs 255 / 268 (match); 103,1 2,648,378 / 4,881,054 vs 2,647 / 4,889 (match within rounding); 103,2 17,998 / 48,830 vs 18 / 48 (match); 1ж chlorate 140,786 / 760,233 vs 136 / 735 (97%); 159а 1,126 / 137,138 vs 1.1 / 136 (match); 159б 12,556 / 2,019,606 vs 12 / 1,904 (94%: Asian frontier not covered); 159в 3,210 / 321,144 vs 3.0 / 311 (97%); 164в shot 7,232 / 28,515 vs 5.2 / 20 (72%). Exports: MSU 231а firearms 290 pud / 24,211 rub, 231б cold arms 6 pud / 232 rub; the bulletin prints no arms export line (not entered).",
+ "year_notes": [
+  "No annual Obzor for 1913 is in the source set. Figures come from the monthly bulletin Svedeniia o vneshnei torgovle po evropeiskoi granitse, December 1913 issue with full-year figures (pdf pp.694-797), Табл. VI column 'Всего 1913 г.' (pdf pp.757-766). Coverage: European frontier incl. the Black Sea frontier of the Caucasus and trade with Finland; the Asian frontier is NOT included. No country split is printed for these articles, so partner = Not specified.",
+  "Bulletin prints quantities in thousand pud and values in thousand credit rubles; values entered x1000, quantities kept in thousand pud as printed. Figures are rounded and preliminary.",
+  "Табл. VI p.758 (printed p.29) is skewed: figure lines sit one line below their labels from 102,а to 104,1, so the line beside 'Селитра чилійская' belongs to 102,б etc. Rows assigned via the 1912 column (= final 1912) and confirmed by MSU 1913.",
+  "Exports: the bulletin's Табл. III has no arms line, so no arms exports entered. MSU (final, whole Empire) gives 231а firearms 290 pud / 24,211 rub and 231б cold arms 6 pud / 232 rub for 1913.",
+  "Explosives: MSU 1913 lists, outside the main total, art. 220 gunpowder 12,841 pud / 50,142 rub, dynamite and other explosives 51,335 pud / 661,769 rub, and blasting accessories (fuses, detonators) 14,599 pud / 236,088 rub. The bulletin prints no explosives lines, so they are not entered as rows (source rule: MSU is a cross-check only).",
+  "Табл. VII (principal goods by main countries) has no arms or saltpetre lines; the only partner figure is Italy, sulphur crude and refined together (91): 519 t.pud / 449 t.rub (1912: 373 / 323), p.781 (printed p.52). Not entered as a row because it merges two articles.",
+  "Not entered: art. 103,3 calcium nitrate (Norwegian saltpetre) and calcium cyanamide, a fertilizer, 142 t.pud / 142 t.rub (MSU 141,774 / 141,774).",
+  "Compared with 1912: Chile saltpetre down to 2,647 t.pud / 4,889 t.rub (3,151 / 5,288); hand firearms 12 t.pud / 1,904 t.rub (12 / 1,930); edged weapons up to 136 t.rub (36); chlorate of potash 136 t.pud (125)."
+ ]
+}
