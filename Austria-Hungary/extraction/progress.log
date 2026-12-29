@@ -90,3 +90,33 @@
 2026-12-29 00:43 UTC | B | 1874 | 75 import rows, 62 export rows | all partner rows match printed totals | doubts: none in digits; two values printed, commercial value entered and official value in the note; printed page + 118 = PDF page
 2026-12-29 00:48 UTC | B | 1875 | 71 import rows, 59 export rows | partner rows match printed totals | doubts: none in digits; one printed value is 9 fl off quantity x price; unit is now the metric centner; printed page + 130 = PDF page
 2026-12-29 00:50 UTC | B | 1876 | 67 import rows, 67 export rows | all partner rows match printed totals | doubts: none; printed page + 146 = PDF page
+2026-12-29 00:51 UTC | B | 1877 | 70 import rows, 62 export rows | all partner rows match printed totals | doubts: none; printed page + 192 = PDF page
+2026-12-29 00:52 UTC | B | 1877 | 70 import rows, 62 export rows | all partner rows match printed totals | doubts: weapon imports South Germany corrected from 134 to 154; printed page + 192 = PDF page
+2026-12-29 00:53 UTC | A | 1831 | 9 import rows, 12 export rows | all sums and price x quantity checks pass | ten-year tables in AH_1840_pt2, foreign and Hungarian trade by article, all sums and ten-year totals match
+2026-12-29 00:53 UTC | A | 1832 | 11 import rows, 13 export rows | all sums and price x quantity checks pass | ten-year tables in AH_1840_pt2, foreign and Hungarian trade by article, all sums and ten-year totals match
+2026-12-29 00:53 UTC | A | 1833 | 11 import rows, 13 export rows | all sums and price x quantity checks pass | ten-year tables in AH_1840_pt2, foreign and Hungarian trade by article, all sums and ten-year totals match
+2026-12-29 00:53 UTC | A | 1834 | 11 import rows, 14 export rows | all sums and price x quantity checks pass | ten-year tables in AH_1840_pt2, foreign and Hungarian trade by article, all sums and ten-year totals match
+2026-12-29 00:53 UTC | A | 1835 | 10 import rows, 14 export rows | all sums and price x quantity checks pass | ten-year tables in AH_1840_pt2, foreign and Hungarian trade by article, all sums and ten-year totals match
+2026-12-29 00:53 UTC | A | 1836 | 12 import rows, 15 export rows | all sums and price x quantity checks pass | ten-year tables in AH_1840_pt2, foreign and Hungarian trade by article, all sums and ten-year totals match
+2026-12-29 00:53 UTC | A | 1837 | 12 import rows, 14 export rows | all sums and price x quantity checks pass | ten-year tables in AH_1840_pt2, foreign and Hungarian trade by article, all sums and ten-year totals match
+2026-12-29 00:53 UTC | A | 1838 | 13 import rows, 14 export rows | all sums and price x quantity checks pass | ten-year tables in AH_1840_pt2, foreign and Hungarian trade by article, all sums and ten-year totals match
+2026-12-29 00:53 UTC | A | 1839 | 12 import rows, 15 export rows | all sums and price x quantity checks pass | ten-year tables in AH_1840_pt2, foreign and Hungarian trade by article, all sums and ten-year totals match
+2026-12-29 00:53 UTC | A | 1840 | 42 import rows, 59 export rows | all sums and price x quantity checks pass | part 2 corrected four Hungarian figures, originals kept in notes
+2026-12-29 00:53 UTC | A | 1841 | 52 import rows, 69 export rows | all sums and price x quantity checks pass | no open doubts
+2026-12-29 00:53 UTC | A | 1843 | 78 import rows, 90 export rows | all sums and price x quantity checks pass | six rows are remainders because scan pp. 428, 444, 468 and 470 are cut off
+2026-12-29 00:53 UTC | A | 1844 | 96 import rows, 104 export rows | all sums and price x quantity checks pass | no open doubts
+2026-12-29 00:53 UTC | A | 1845 | 98 import rows, 103 export rows | all sums and price x quantity checks pass | no open doubts
+2026-12-29 00:53 UTC | A | 1846 | 89 import rows, 102 export rows | all sums and price x quantity checks pass | no open doubts
+2026-12-29 00:56 UTC | B | 1878 | 8 import rows, 5 export rows | from comparison tables only; quantity x price agrees with printed values | doubts: incomplete year, weapons and explosives not printed; no 1878 volume in the source set
+2026-12-29 00:56 UTC | B | 1879 | 8 import rows, 5 export rows | from comparison tables only; quantity x price agrees with printed values | doubts: incomplete year, weapons and explosives not printed; scan holds only the overview part
+2026-12-29 00:56 UTC | B | 1880 | 57 import rows, 0 export rows | all partner rows match printed totals | doubts: none in digits; the scan holds imports only, no export tables for 1880; printed page + 6 = PDF page
+2026-12-29 01:20 UTC | A | 1843 | 78 import rows, 93 export rows | partner sums match printed totals and the ten-year tables 1841-1850 | six rows are remainders because the scan is cut off; a nitrate export line of 21 Ctr. added
+2026-12-29 01:20 UTC | A | 1844 | 97 import rows, 105 export rows | partner sums match printed totals and the ten-year tables 1841-1850 | added a duty-free military weapons export line (18,670 fl) found through the ten-year tables
+2026-12-29 01:20 UTC | A | 1845 | 98 import rows, 105 export rows | partner sums match printed totals and the ten-year tables 1841-1850 | a nitrate export line of 72 Ctr. added
+2026-12-29 01:20 UTC | A | 1846 | 90 import rows, 101 export rows | partner sums match printed totals and the ten-year tables 1841-1850 | corrected row counts
+2026-12-29 01:20 UTC | A | 1847 | 93 import rows, 115 export rows | partner sums match printed totals and the ten-year tables 1841-1850 | none
+2026-12-29 01:20 UTC | A | 1848 | 60 import rows, 80 export rows | partner sums match printed totals and the ten-year tables 1841-1850 | source leaves out Lombardy, Venice and Hungary in part
+2026-12-29 01:20 UTC | A | 1849 | 60 import rows, 73 export rows | partner sums match printed totals except one | printed import weapons total is 18,813 fl but its partners add up to 18,821 fl; same source gaps as 1848
+2026-12-29 01:20 UTC | A | 1850 | 87 import rows, 94 export rows | partner sums match printed totals and the ten-year tables 1841-1850 | none
+2026-12-29 01:20 UTC | A | 1851 | 81 import rows, 66 export rows | partner sums match printed totals | none
+2026-12-29 01:20 UTC | A | 1852 | 152 import rows, 147 export rows | partner sums match printed totals | new tariff from 1 Feb 1852: two lines per article and mixed headings (upper limits); quantities up to end of January have no price, so value not checked; cast lead left out because shot is no longer named

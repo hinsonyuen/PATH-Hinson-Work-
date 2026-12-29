@@ -4,7 +4,7 @@
  "files": [
   "AH_1844_Ausweise_ONB.pdf"
  ],
- "processed_at": "2026-12-29 00:37 UTC",
+ "processed_at": "2026-12-29 01:19 UTC",
  "partial": false,
  "resume": "",
  "imports": [
@@ -1543,6 +1543,22 @@
    "entry": "Transit",
    "source": "AH_1844_Ausweise_ONB.pdf pp.700-701 (printed pp. 660-661), Tab. XXXVIII Waaren-Durchfuhr durch Dalmatien",
    "note": "Heading covers firearms, edged weapons and parts together; Value at the official valuation price of 200 fl CM per Ctr.; Dalmatia and the Quarnero islands had their own customs tariff; partner is the frontier crossed, and trade by sea includes trade with other parts of the monarchy, so do not add to the general customs area; Transit by frontier of ENTRY; the same goods appear in the exports list by frontier of exit, do not add the two; Left again over: Montenegro 17 Ctr."
+  },
+  {
+   "type": "Weapons of all kinds and parts (Waffen), on approval",
+   "type_original": "Waffen aller Gattung und ihre Bestandtheile, zum Privat- und Militärgebrauche, als: Flinten, Stutzbüchsen (Stutzen), Scheibenröhre, Pistolen, Terzerole, Flinten- und Pistolenläufe und Schlösser, Säbel, Degen, Säbel- und Degenklingen, Rappiere und Rappierklingen; Einfuhr auf ungewissen Verkauf",
+   "tariff_number": null,
+   "category": "Small arms",
+   "raw_material": false,
+   "partner": "Hungary and Transylvania",
+   "region": "Intermediate trade: goods entering Styria, Carinthia and Carniola",
+   "quantity": null,
+   "unit": null,
+   "value": 130,
+   "currency": "fl CM",
+   "entry": "Improvement trade",
+   "source": "AH_1844_Ausweise_ONB.pdf pp.628-629 (printed pp. 588-589), Einfuhr auf ungewissen Verkauf aus Ungarn und Siebenbürgen",
+   "note": "Internal trade of the monarchy across the Hungarian customs line, not foreign trade: do not add to the foreign total; Heading covers firearms, edged weapons (sabres, swords, blades), barrels and locks together; Declared value (erklärter Werth); no weight or number of pieces is printed; Temporary duty-free entry on approval (auf ungewissen Verkauf): do not add to the special-trade figures"
   }
  ],
  "exports": [
@@ -2715,6 +2731,38 @@
    "note": "Heading covers firearms, edged weapons (sabres, swords, blades), barrels and locks together; Declared value (erklärter Werth); no weight or number of pieces is printed; Partner is the frontier or port crossed ('von oder über' / 'nach oder über'), not proven origin or destination"
   },
   {
+   "type": "Weapons of all kinds and parts (Waffen), duty-free for the military",
+   "type_original": "Waffen aller Gattung und ihre Bestandtheile, zum Privat- und Militärgebrauche, als: Flinten, Stutzbüchsen (Stutzen), Scheibenröhre, Pistolen, Terzerole, Flinten- und Pistolenläufe und Schlösser, Säbel, Degen, Säbel- und Degenklingen, Rappiere und Rappierklingen; zollfrei für Militär-Branchen",
+   "tariff_number": null,
+   "category": "Small arms",
+   "raw_material": false,
+   "partner": "Saxony",
+   "region": null,
+   "quantity": null,
+   "unit": null,
+   "value": 18,
+   "currency": "fl CM",
+   "entry": "Special trade",
+   "source": "AH_1844_Ausweise_ONB.pdf pp.190-191 (printed pp. 150-151), Tab. IV Waaren-Ausfuhr",
+   "note": "Heading covers firearms, edged weapons (sabres, swords, blades), barrels and locks together; Declared value (erklärter Werth); no weight or number of pieces is printed; Partner is the frontier or port crossed ('von oder über' / 'nach oder über'), not proven origin or destination"
+  },
+  {
+   "type": "Weapons of all kinds and parts (Waffen), duty-free for the military",
+   "type_original": "Waffen aller Gattung und ihre Bestandtheile, zum Privat- und Militärgebrauche, als: Flinten, Stutzbüchsen (Stutzen), Scheibenröhre, Pistolen, Terzerole, Flinten- und Pistolenläufe und Schlösser, Säbel, Degen, Säbel- und Degenklingen, Rappiere und Rappierklingen; zollfrei für Militär-Branchen",
+   "tariff_number": null,
+   "category": "Small arms",
+   "raw_material": false,
+   "partner": "Venice (port)",
+   "region": null,
+   "quantity": null,
+   "unit": null,
+   "value": 18652,
+   "currency": "fl CM",
+   "entry": "Special trade",
+   "source": "AH_1844_Ausweise_ONB.pdf pp.190-191 (printed pp. 150-151), Tab. IV Waaren-Ausfuhr",
+   "note": "Heading covers firearms, edged weapons (sabres, swords, blades), barrels and locks together; Declared value (erklärter Werth); no weight or number of pieces is printed; Partner is the frontier or port crossed ('von oder über' / 'nach oder über'), not proven origin or destination"
+  },
+  {
    "type": "Lead balls and shot (Kugeln und Schrot)",
    "type_original": "Blei, gegossenes, als: Kugeln und Schrot",
    "tariff_number": null,
@@ -3163,22 +3211,6 @@
    "note": "Heading covers firearms, edged weapons (sabres, swords, blades), barrels and locks together; Declared value (erklärter Werth); no weight or number of pieces is printed; Partner is the frontier or port crossed ('von oder über' / 'nach oder über'), not proven origin or destination; Temporary duty-free dispatch on approval (auf ungewissen Verkauf); goods not returned in time are already counted in the ordinary trade: do not add to the special-trade figures"
   },
   {
-   "type": "Weapons of all kinds and parts (Waffen), on approval",
-   "type_original": "Waffen aller Gattung und ihre Bestandtheile, zum Privat- und Militärgebrauche, als: Flinten, Stutzbüchsen (Stutzen), Scheibenröhre, Pistolen, Terzerole, Flinten- und Pistolenläufe und Schlösser, Säbel, Degen, Säbel- und Degenklingen, Rappiere und Rappierklingen; Ausfuhr auf ungewissen Verkauf",
-   "tariff_number": null,
-   "category": "Small arms",
-   "raw_material": false,
-   "partner": "Hungary and Transylvania",
-   "region": "Intermediate trade: goods leaving Styria, Carinthia and Carniola",
-   "quantity": null,
-   "unit": null,
-   "value": 130,
-   "currency": "fl CM",
-   "entry": "Improvement trade",
-   "source": "AH_1844_Ausweise_ONB.pdf pp.628-629 (printed pp. 588-589), Tab. XXXI Ausfuhr auf ungewissen Verkauf nach Ungarn und Siebenbürgen",
-   "note": "Internal trade of the monarchy across the Hungarian customs line, not foreign trade: do not add to the foreign total; Heading covers firearms, edged weapons (sabres, swords, blades), barrels and locks together; Declared value (erklärter Werth); no weight or number of pieces is printed; Temporary duty-free dispatch on approval (auf ungewissen Verkauf); goods not returned in time are already counted in the ordinary trade: do not add to the special-trade figures"
-  },
-  {
    "type": "Gunpowder and percussion caps (Pulver)",
    "type_original": "Pulver, als: Schießpulver, dann Zündhütchen",
    "tariff_number": null,
@@ -3610,6 +3642,15 @@
   },
   {
    "list": "exports",
+   "type": "Weapons of all kinds and parts (Waffen), duty-free for the military",
+   "entry": "Special trade",
+   "region": null,
+   "quantity": null,
+   "value": 18670,
+   "source": "AH_1844_Ausweise_ONB.pdf pp.190-191 (printed pp. 150-151), Tab. IV Waaren-Ausfuhr"
+  },
+  {
+   "list": "exports",
    "type": "Lead balls and shot (Kugeln und Schrot)",
    "entry": "Special trade",
    "region": "Intermediate trade: goods leaving Lower Austria",
@@ -3690,13 +3731,13 @@
    "source": "AH_1844_Ausweise_ONB.pdf pp.472-473 (printed pp. 432-433), Tab. XVII Ausfuhr auf ungewissen Verkauf"
   },
   {
-   "list": "exports",
+   "list": "imports",
    "type": "Weapons of all kinds and parts (Waffen), on approval",
    "entry": "Improvement trade",
-   "region": "Intermediate trade: goods leaving Styria, Carinthia and Carniola",
+   "region": "Intermediate trade: goods entering Styria, Carinthia and Carniola",
    "quantity": null,
    "value": 130,
-   "source": "AH_1844_Ausweise_ONB.pdf pp.628-629 (printed pp. 588-589), Tab. XXXI Ausfuhr auf ungewissen Verkauf nach Ungarn und Siebenbürgen"
+   "source": "AH_1844_Ausweise_ONB.pdf pp.628-629 (printed pp. 588-589), Einfuhr auf ungewissen Verkauf aus Ungarn und Siebenbürgen"
   },
   {
    "list": "exports",

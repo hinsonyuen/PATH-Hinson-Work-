@@ -69,7 +69,7 @@ def build(kind, work, staged):
         ws = wb.create_sheet(str(y))
         header(ws, cols, widths)
         u, d = work.get(y), staged.get(y)
-        if not u:
+        if not u and not d:
             ws.append(["No data: no trade volume for this year is in the source set"] + [""] * 12)
             ws.cell(row=2, column=1).font = GREY
             notes.append((str(y), "Missing year: no annual volume or bulletin for this year is in the source set. Missing data is not zero trade."))
@@ -98,7 +98,7 @@ def build(kind, work, staged):
             text = f"{art}Source: {r.get('source') or ''}" + (f"\n{r['note']}" if r.get("note") else "")
             ws.cell(row=row, column=1).comment = Comment(text, "Claude")
         if not rows:
-            ws.append(["No arms entries found in this year's source"] + [""] * 12)
+            ws.append([d.get("empty_" + kind) or "No arms entries found in this year's source"] + [""] * 12)
             ws.cell(row=ws.max_row, column=1).font = GREY
         if d.get("partial"):
             ws.append(["Partial: this year is still being processed"] + [""] * 12)
@@ -114,7 +114,7 @@ def build(kind, work, staged):
         ("All", "Imported from / Exported to = the country or frontier as printed; 'Not specified' where the volume gives only a total. Region holds the customs region when the table separates them (e.g. Austria proper vs Hungary before 1851, or Dalmatia)."),
         ("All", "Trade regime: Special trade (freier Verkehr / Spezialhandel) unless the row says Re-export, Transit, or Improvement trade (Vormerkverkehr)."),
         ("All", "Category: Raw material (sulphur, saltpetre, other explosive ingredients), Small arms, Large guns, Ammunition, Explosives, Edged weapons, Parts, Other military."),
-        ("All", "Years with no volume in the source set: 1878, 1881, 1892, 1896, 1904. 1892 and 1896 are filled from the 1897 volume, which prints both years by country in rounded values. 1901 and 1903 have only part of their volumes. Missing data is not zero trade."),
+        ("All", "Years with no volume in the source set: 1878, 1881, 1892, 1896, 1904. 1878 is filled in small part from the 1875-1879 comparison tables of the 1879 volume; 1879 has only those tables, and 1880 has imports only. 1892 and 1896 are filled from the 1897 volume, which prints both years by country in rounded values. 1901 and 1903 have only part of their volumes. Missing data is not zero trade."),
     ]
     for r in general:
         ns.append(r)

@@ -4,7 +4,7 @@
  "files": [
   "AH_1845_Ausweise_ONB.pdf"
  ],
- "processed_at": "2026-12-29 00:50 UTC",
+ "processed_at": "2026-12-29 01:13 UTC",
  "partial": false,
  "resume": "",
  "imports": [
@@ -2139,6 +2139,38 @@
    "note": "Value not printed by partner; official valuation price 12 fl CM per Ctr., printed value of the whole article 10,548 fl CM; Partner is the frontier or port crossed ('von oder über' / 'nach oder über'), not proven origin or destination"
   },
   {
+   "type": "Nitrate of soda / Chile saltpetre (salpetersaures Natron)",
+   "type_original": "Natron, salpetersaures",
+   "tariff_number": null,
+   "category": "Raw material",
+   "raw_material": true,
+   "partner": "South Germany",
+   "region": null,
+   "quantity": 3,
+   "unit": "Ctr. sporco (gross)",
+   "value": null,
+   "currency": null,
+   "entry": "Special trade",
+   "source": "AH_1845_Ausweise_ONB.pdf pp.168-169 (printed pp. A. 130-131), Tab. IV Waaren-Ausfuhr",
+   "note": "Value not printed by partner; official valuation price 13 fl CM per Ctr., printed value of the whole article 936 fl CM; Partner is the frontier or port crossed ('von oder über' / 'nach oder über'), not proven origin or destination"
+  },
+  {
+   "type": "Nitrate of soda / Chile saltpetre (salpetersaures Natron)",
+   "type_original": "Natron, salpetersaures",
+   "tariff_number": null,
+   "category": "Raw material",
+   "raw_material": true,
+   "partner": "Foreign Italian states",
+   "region": null,
+   "quantity": 69,
+   "unit": "Ctr. sporco (gross)",
+   "value": null,
+   "currency": null,
+   "entry": "Special trade",
+   "source": "AH_1845_Ausweise_ONB.pdf pp.168-169 (printed pp. A. 130-131), Tab. IV Waaren-Ausfuhr",
+   "note": "Value not printed by partner; official valuation price 13 fl CM per Ctr., printed value of the whole article 936 fl CM; Partner is the frontier or port crossed ('von oder über' / 'nach oder über'), not proven origin or destination"
+  },
+  {
    "type": "Percussion caps (Zündhütchen)",
    "type_original": "Kupfer: Zündhütchen",
    "tariff_number": null,
@@ -3542,6 +3574,15 @@
    "quantity": 879,
    "value": 10548,
    "source": "AH_1845_Ausweise_ONB.pdf pp.132-133 (printed pp. A. 94-95), Tab. IV Waaren-Ausfuhr"
+  },
+  {
+   "list": "exports",
+   "type": "Nitrate of soda / Chile saltpetre (salpetersaures Natron)",
+   "entry": "Special trade",
+   "region": null,
+   "quantity": 72,
+   "value": 936,
+   "source": "AH_1845_Ausweise_ONB.pdf pp.168-169 (printed pp. A. 130-131), Tab. IV Waaren-Ausfuhr"
   },
   {
    "list": "exports",

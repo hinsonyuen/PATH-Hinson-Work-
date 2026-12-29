@@ -4,7 +4,7 @@
  "files": [
   "AH_1843_Ausweise_ONB.pdf"
  ],
- "processed_at": "2026-12-29 00:26 UTC",
+ "processed_at": "2026-12-29 01:12 UTC",
  "partial": false,
  "resume": "",
  "imports": [
@@ -1659,6 +1659,54 @@
    "note": "Value not printed by partner; official valuation price 12 fl CM per Ctr., printed value of the whole article 9,456 fl CM; Partner is the frontier or port crossed ('von oder über' / 'nach oder über'), not proven origin or destination"
   },
   {
+   "type": "Nitrate of soda / Chile saltpetre (salpetersaures Natron)",
+   "type_original": "Natron, salpetersaures",
+   "tariff_number": null,
+   "category": "Raw material",
+   "raw_material": true,
+   "partner": "Saxony",
+   "region": null,
+   "quantity": 6,
+   "unit": "Ctr. sporco (gross)",
+   "value": null,
+   "currency": null,
+   "entry": "Special trade",
+   "source": "AH_1843_Ausweise_ONB.pdf pp.166-167 (printed pp. 128-129), Tab. IV Waaren-Ausfuhr",
+   "note": "Value not printed by partner; official valuation price 13 fl CM per Ctr., printed value of the whole article 273 fl CM; Partner is the frontier or port crossed ('von oder über' / 'nach oder über'), not proven origin or destination"
+  },
+  {
+   "type": "Nitrate of soda / Chile saltpetre (salpetersaures Natron)",
+   "type_original": "Natron, salpetersaures",
+   "tariff_number": null,
+   "category": "Raw material",
+   "raw_material": true,
+   "partner": "Russia (other frontiers)",
+   "region": null,
+   "quantity": 2,
+   "unit": "Ctr. sporco (gross)",
+   "value": null,
+   "currency": null,
+   "entry": "Special trade",
+   "source": "AH_1843_Ausweise_ONB.pdf pp.166-167 (printed pp. 128-129), Tab. IV Waaren-Ausfuhr",
+   "note": "Value not printed by partner; official valuation price 13 fl CM per Ctr., printed value of the whole article 273 fl CM; Partner is the frontier or port crossed ('von oder über' / 'nach oder über'), not proven origin or destination"
+  },
+  {
+   "type": "Nitrate of soda / Chile saltpetre (salpetersaures Natron)",
+   "type_original": "Natron, salpetersaures",
+   "tariff_number": null,
+   "category": "Raw material",
+   "raw_material": true,
+   "partner": "Switzerland",
+   "region": null,
+   "quantity": 13,
+   "unit": "Ctr. sporco (gross)",
+   "value": null,
+   "currency": null,
+   "entry": "Special trade",
+   "source": "AH_1843_Ausweise_ONB.pdf pp.166-167 (printed pp. 128-129), Tab. IV Waaren-Ausfuhr",
+   "note": "Value not printed by partner; official valuation price 13 fl CM per Ctr., printed value of the whole article 273 fl CM; Partner is the frontier or port crossed ('von oder über' / 'nach oder über'), not proven origin or destination"
+  },
+  {
    "type": "Percussion caps (Zündhütchen)",
    "type_original": "Kupfer: Zündhütchen",
    "tariff_number": null,
@@ -2999,6 +3047,15 @@
   },
   {
    "list": "exports",
+   "type": "Nitrate of soda / Chile saltpetre (salpetersaures Natron)",
+   "entry": "Special trade",
+   "region": null,
+   "quantity": 21,
+   "value": 273,
+   "source": "AH_1843_Ausweise_ONB.pdf pp.166-167 (printed pp. 128-129), Tab. IV Waaren-Ausfuhr"
+  },
+  {
+   "list": "exports",
    "type": "Percussion caps (Zündhütchen)",
    "entry": "Special trade",
    "region": null,
@@ -3151,7 +3208,7 @@
   "Transit through the general customs area appears twice, by frontier of entry (imports) and of exit (exports). Do not add the two.",
   "Some left-hand pages of the scan (PDF pp. 428, 444, 468, 470) are cut off at the inner edge. Where that hides partner or province columns, one row gives the remainder of the printed total for the hidden columns together. Article totals are complete.",
   "Dalmatia and the Quarnero islands are a separate customs area with one total per article. The Dalmatian transit includes 870 Ctr. (34,800 fl) of gunpowder and percussion caps.",
-  "No foreign imports of percussion caps, lead balls and shot, or saltpetre, and no foreign exports of saltpetre or nitrate of soda are listed. Not listed does not prove zero trade.",
+  "No foreign imports of percussion caps, lead balls and shot, or saltpetre, and no foreign exports of saltpetre are listed. Not listed does not prove zero trade.",
   "Left out: flints (Feuersteine), raw and sheet lead outside the mixed headings, and general headings for other salts and acids."
  ]
 }
